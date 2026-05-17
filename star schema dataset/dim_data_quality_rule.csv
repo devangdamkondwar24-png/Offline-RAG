@@ -1,0 +1,126 @@
+dq_rule_id,rule_name,rule_type,severity
+1,Rule Name 1,Type C,Low
+2,Rule Name 2,Type B,High
+3,Rule Name 3,Type B,Low
+4,Rule Name 4,Type B,Medium
+5,Rule Name 5,Type A,Low
+6,Rule Name 6,Group 2,Medium
+7,Rule Name 7,Type A,Critical
+8,Rule Name 8,Premium,Low
+9,Rule Name 9,Type C,Medium
+10,Rule Name 10,Type C,Critical
+11,Rule Name 11,Standard,Critical
+12,Rule Name 12,Group 2,Medium
+13,Rule Name 13,Premium,Critical
+14,Rule Name 14,Type C,Low
+15,Rule Name 15,Standard,Low
+16,Rule Name 16,Group 1,Critical
+17,Rule Name 17,Group 1,High
+18,Rule Name 18,Type A,Medium
+19,Rule Name 19,Type C,Low
+20,Rule Name 20,Type C,Low
+21,Rule Name 21,Standard,Medium
+22,Rule Name 22,Standard,Low
+23,Rule Name 23,Type C,Medium
+24,Rule Name 24,Group 2,High
+25,Rule Name 25,Type C,Critical
+26,Rule Name 26,Standard,Low
+27,Rule Name 27,Standard,High
+28,Rule Name 28,Type A,Critical
+29,Rule Name 29,Type A,High
+30,Rule Name 30,Type B,Low
+31,Rule Name 31,Standard,Low
+32,Rule Name 32,Type B,Medium
+33,Rule Name 33,Group 2,Critical
+34,Rule Name 34,Premium,Medium
+35,Rule Name 35,Standard,Medium
+36,Rule Name 36,Type C,Critical
+37,Rule Name 37,Type B,Critical
+38,Rule Name 38,Premium,Medium
+39,Rule Name 39,Standard,Critical
+40,Rule Name 40,Type C,Medium
+41,Rule Name 41,Type B,Low
+42,Rule Name 42,Group 2,Medium
+43,Rule Name 43,Type A,Critical
+44,Rule Name 44,Type A,Critical
+45,Rule Name 45,Group 2,Medium
+46,Rule Name 46,Standard,Medium
+47,Rule Name 47,Type A,Critical
+48,Rule Name 48,Standard,High
+49,Rule Name 49,Group 2,Critical
+50,Rule Name 50,Standard,Medium
+51,Rule Name 51,Standard,High
+52,Rule Name 52,Group 1,Medium
+53,Rule Name 53,Type C,Medium
+54,Rule Name 54,Type C,Critical
+55,Rule Name 55,Group 1,Critical
+56,Rule Name 56,Group 2,High
+57,Rule Name 57,Group 2,Critical
+58,Rule Name 58,Type C,Low
+59,Rule Name 59,Type B,Low
+60,Rule Name 60,Premium,High
+61,Rule Name 61,Group 1,Critical
+62,Rule Name 62,Type C,Medium
+63,Rule Name 63,Standard,Critical
+64,Rule Name 64,Type A,Medium
+65,Rule Name 65,Group 1,High
+66,Rule Name 66,Standard,Low
+67,Rule Name 67,Type C,Critical
+68,Rule Name 68,Standard,Medium
+69,Rule Name 69,Premium,Critical
+70,Rule Name 70,Premium,Critical
+71,Rule Name 71,Group 2,Critical
+72,Rule Name 72,Standard,Medium
+73,Rule Name 73,Type A,High
+74,Rule Name 74,Type C,Medium
+75,Rule Name 75,Premium,Critical
+76,Rule Name 76,Type A,High
+77,Rule Name 77,Type C,High
+78,Rule Name 78,Group 1,Critical
+79,Rule Name 79,Premium,Critical
+80,Rule Name 80,Group 1,Critical
+81,Rule Name 81,Type C,Low
+82,Rule Name 82,Type C,Critical
+83,Rule Name 83,Standard,Medium
+84,Rule Name 84,Type C,Low
+85,Rule Name 85,Type C,Critical
+86,Rule Name 86,Group 1,Medium
+87,Rule Name 87,Group 2,Medium
+88,Rule Name 88,Group 2,Medium
+89,Rule Name 89,Premium,Low
+90,Rule Name 90,Group 2,High
+91,Rule Name 91,Type B,Low
+92,Rule Name 92,Standard,Low
+93,Rule Name 93,Premium,Critical
+94,Rule Name 94,Type A,High
+95,Rule Name 95,Type C,Low
+96,Rule Name 96,Standard,Low
+97,Rule Name 97,Group 2,Medium
+98,Rule Name 98,Type C,Medium
+99,Rule Name 99,Type B,Critical
+100,Rule Name 100,Premium,Medium
+101,Rule Name 101,Type C,Medium
+102,Rule Name 102,Type C,High
+103,Rule Name 103,Group 1,Medium
+104,Rule Name 104,Group 2,Medium
+105,Rule Name 105,Type A,Low
+106,Rule Name 106,Premium,Low
+107,Rule Name 107,Premium,Low
+108,Rule Name 108,Group 2,Critical
+109,Rule Name 109,Premium,Critical
+110,Rule Name 110,Type A,Medium
+111,Rule Name 111,Type C,High
+112,Rule Name 112,Type A,Medium
+113,Rule Name 113,Standard,Medium
+114,Rule Name 114,Type A,High
+115,Rule Name 115,Standard,Low
+116,Rule Name 116,Premium,Critical
+117,Rule Name 117,Standard,Critical
+118,Rule Name 118,Type B,High
+119,Rule Name 119,Premium,Low
+120,Rule Name 120,Type A,Low
+121,Rule Name 121,Group 2,Critical
+122,Rule Name 122,Type A,Low
+123,Rule Name 123,Standard,Medium
+124,Rule Name 124,Type A,Critical
+125,Rule Name 125,Type B,High

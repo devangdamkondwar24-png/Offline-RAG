@@ -1,0 +1,126 @@
+change_request_id,cr_number,change_type,approval_status
+1,Standard,Group 2,Active
+2,Standard,Premium,Cancelled
+3,Standard,Group 2,Completed
+4,Type A,Group 1,Planned
+5,Premium,Standard,Active
+6,Type C,Premium,Planned
+7,Premium,Premium,Completed
+8,Premium,Type A,On Hold
+9,Group 1,Standard,Cancelled
+10,Standard,Standard,Planned
+11,Group 1,Premium,Active
+12,Type A,Type B,In Progress
+13,Type C,Premium,In Progress
+14,Group 2,Premium,In Progress
+15,Type A,Standard,Closed
+16,Type C,Group 1,Completed
+17,Type C,Type B,Closed
+18,Premium,Group 1,Closed
+19,Type C,Type A,On Hold
+20,Standard,Standard,Active
+21,Group 1,Standard,Planned
+22,Premium,Type B,In Progress
+23,Type C,Type C,On Hold
+24,Standard,Group 1,On Hold
+25,Premium,Group 1,Completed
+26,Type C,Group 2,On Hold
+27,Group 2,Type A,In Progress
+28,Type B,Type B,Cancelled
+29,Type C,Type A,Closed
+30,Type C,Group 2,On Hold
+31,Standard,Type C,On Hold
+32,Standard,Type B,Cancelled
+33,Standard,Type C,Planned
+34,Standard,Group 1,Completed
+35,Type C,Type B,Completed
+36,Premium,Standard,Closed
+37,Type B,Group 2,On Hold
+38,Premium,Group 1,On Hold
+39,Standard,Type B,Active
+40,Premium,Type B,Cancelled
+41,Type C,Type B,Cancelled
+42,Type A,Type C,On Hold
+43,Standard,Group 2,Completed
+44,Premium,Group 2,Planned
+45,Group 1,Group 2,Closed
+46,Type C,Standard,Closed
+47,Group 2,Premium,Cancelled
+48,Type C,Group 2,On Hold
+49,Group 1,Premium,Planned
+50,Standard,Type B,In Progress
+51,Group 2,Group 1,Closed
+52,Group 1,Group 1,Active
+53,Standard,Type A,On Hold
+54,Type B,Type C,Closed
+55,Type B,Type B,On Hold
+56,Group 2,Premium,Completed
+57,Premium,Type A,Completed
+58,Type B,Type C,Planned
+59,Group 1,Group 2,Completed
+60,Type A,Premium,Completed
+61,Premium,Premium,In Progress
+62,Premium,Group 2,Closed
+63,Standard,Type B,On Hold
+64,Standard,Type A,Planned
+65,Standard,Type A,On Hold
+66,Group 2,Type A,On Hold
+67,Group 2,Group 2,In Progress
+68,Standard,Group 2,In Progress
+69,Type A,Premium,Active
+70,Group 1,Group 2,Cancelled
+71,Type B,Type B,On Hold
+72,Premium,Standard,Closed
+73,Standard,Standard,In Progress
+74,Type B,Type B,Completed
+75,Standard,Group 1,Closed
+76,Type A,Group 2,On Hold
+77,Group 2,Type C,Active
+78,Standard,Type B,Completed
+79,Premium,Type A,Closed
+80,Group 2,Type C,Active
+81,Type B,Type B,Closed
+82,Group 2,Premium,Cancelled
+83,Group 1,Group 1,Active
+84,Group 2,Premium,Active
+85,Type C,Premium,Completed
+86,Type A,Type B,Planned
+87,Type A,Group 1,Active
+88,Group 1,Type B,Active
+89,Group 2,Group 2,Closed
+90,Group 2,Group 1,On Hold
+91,Group 2,Type A,Cancelled
+92,Group 1,Premium,Active
+93,Standard,Group 1,In Progress
+94,Standard,Type B,Cancelled
+95,Premium,Standard,Cancelled
+96,Premium,Group 1,Active
+97,Type C,Premium,Planned
+98,Group 2,Type C,Planned
+99,Standard,Type B,On Hold
+100,Group 2,Group 1,Cancelled
+101,Type C,Standard,On Hold
+102,Type C,Premium,Cancelled
+103,Type B,Type C,On Hold
+104,Standard,Group 2,Cancelled
+105,Type C,Standard,Planned
+106,Type A,Premium,Closed
+107,Group 1,Type A,On Hold
+108,Group 2,Group 1,Planned
+109,Type B,Type B,Active
+110,Premium,Group 1,Completed
+111,Type C,Type A,In Progress
+112,Group 1,Type C,Completed
+113,Standard,Group 2,In Progress
+114,Type B,Type B,In Progress
+115,Type A,Premium,Closed
+116,Type B,Type C,Cancelled
+117,Type C,Type C,In Progress
+118,Group 2,Group 1,Active
+119,Standard,Type C,Cancelled
+120,Type B,Group 2,Completed
+121,Type B,Type C,Closed
+122,Type B,Premium,Planned
+123,Premium,Type B,In Progress
+124,Type B,Group 2,Completed
+125,Type B,Type C,Cancelled

@@ -1,0 +1,126 @@
+training_id,training_name,training_category,mandatory_flag,delivery_mode
+1,Training Name 1,Group 2,N,Type A
+2,Training Name 2,Type B,Y,Type A
+3,Training Name 3,Type B,Y,Type A
+4,Training Name 4,Group 1,N,Type B
+5,Training Name 5,Standard,N,Group 1
+6,Training Name 6,Type A,N,Type A
+7,Training Name 7,Group 1,N,Standard
+8,Training Name 8,Group 2,N,Group 1
+9,Training Name 9,Group 1,Y,Premium
+10,Training Name 10,Standard,Y,Type A
+11,Training Name 11,Type C,Y,Type B
+12,Training Name 12,Premium,N,Type B
+13,Training Name 13,Premium,Y,Standard
+14,Training Name 14,Group 2,N,Group 2
+15,Training Name 15,Standard,Y,Group 2
+16,Training Name 16,Type A,Y,Group 1
+17,Training Name 17,Type A,Y,Premium
+18,Training Name 18,Group 1,Y,Type C
+19,Training Name 19,Type A,N,Standard
+20,Training Name 20,Standard,Y,Group 1
+21,Training Name 21,Type C,Y,Premium
+22,Training Name 22,Type C,Y,Type A
+23,Training Name 23,Type A,N,Premium
+24,Training Name 24,Standard,N,Group 1
+25,Training Name 25,Standard,N,Group 2
+26,Training Name 26,Standard,Y,Type C
+27,Training Name 27,Type A,N,Type C
+28,Training Name 28,Standard,Y,Type B
+29,Training Name 29,Premium,Y,Premium
+30,Training Name 30,Standard,N,Type C
+31,Training Name 31,Premium,Y,Standard
+32,Training Name 32,Type A,N,Type A
+33,Training Name 33,Group 1,N,Type B
+34,Training Name 34,Type B,N,Type A
+35,Training Name 35,Type A,Y,Type B
+36,Training Name 36,Group 1,N,Type C
+37,Training Name 37,Standard,Y,Type A
+38,Training Name 38,Type C,N,Premium
+39,Training Name 39,Group 1,N,Standard
+40,Training Name 40,Group 2,Y,Type C
+41,Training Name 41,Standard,Y,Premium
+42,Training Name 42,Type C,Y,Group 1
+43,Training Name 43,Group 1,N,Group 1
+44,Training Name 44,Type C,N,Type A
+45,Training Name 45,Premium,N,Premium
+46,Training Name 46,Type C,Y,Group 1
+47,Training Name 47,Standard,N,Type A
+48,Training Name 48,Type A,N,Group 1
+49,Training Name 49,Standard,Y,Standard
+50,Training Name 50,Standard,Y,Group 1
+51,Training Name 51,Group 2,Y,Type C
+52,Training Name 52,Group 1,N,Type A
+53,Training Name 53,Premium,N,Type C
+54,Training Name 54,Type B,Y,Standard
+55,Training Name 55,Type C,Y,Group 2
+56,Training Name 56,Group 1,N,Group 2
+57,Training Name 57,Type A,Y,Type A
+58,Training Name 58,Group 2,Y,Group 2
+59,Training Name 59,Group 1,N,Type A
+60,Training Name 60,Group 1,N,Type C
+61,Training Name 61,Type C,Y,Premium
+62,Training Name 62,Group 2,Y,Type A
+63,Training Name 63,Standard,N,Type B
+64,Training Name 64,Premium,Y,Premium
+65,Training Name 65,Group 1,Y,Type A
+66,Training Name 66,Group 1,N,Type C
+67,Training Name 67,Group 2,N,Premium
+68,Training Name 68,Standard,N,Group 2
+69,Training Name 69,Premium,N,Type C
+70,Training Name 70,Premium,Y,Type B
+71,Training Name 71,Type B,Y,Standard
+72,Training Name 72,Group 2,N,Premium
+73,Training Name 73,Standard,Y,Group 1
+74,Training Name 74,Group 2,Y,Type A
+75,Training Name 75,Group 1,Y,Type A
+76,Training Name 76,Type B,N,Group 1
+77,Training Name 77,Standard,N,Premium
+78,Training Name 78,Standard,N,Type C
+79,Training Name 79,Group 2,N,Standard
+80,Training Name 80,Standard,N,Premium
+81,Training Name 81,Type C,Y,Type B
+82,Training Name 82,Type B,Y,Type B
+83,Training Name 83,Type A,Y,Standard
+84,Training Name 84,Type B,Y,Type B
+85,Training Name 85,Group 1,Y,Standard
+86,Training Name 86,Type B,N,Premium
+87,Training Name 87,Standard,Y,Type A
+88,Training Name 88,Type C,N,Type B
+89,Training Name 89,Group 1,N,Type A
+90,Training Name 90,Type A,Y,Type B
+91,Training Name 91,Standard,N,Group 1
+92,Training Name 92,Group 1,Y,Premium
+93,Training Name 93,Group 1,Y,Type B
+94,Training Name 94,Type C,N,Type A
+95,Training Name 95,Type C,Y,Type A
+96,Training Name 96,Standard,N,Group 1
+97,Training Name 97,Premium,N,Standard
+98,Training Name 98,Group 2,N,Type A
+99,Training Name 99,Group 1,N,Group 1
+100,Training Name 100,Group 2,N,Type B
+101,Training Name 101,Standard,Y,Group 2
+102,Training Name 102,Type A,N,Group 2
+103,Training Name 103,Type C,Y,Type C
+104,Training Name 104,Standard,N,Group 1
+105,Training Name 105,Type A,N,Group 2
+106,Training Name 106,Standard,N,Group 1
+107,Training Name 107,Standard,N,Type A
+108,Training Name 108,Type B,N,Standard
+109,Training Name 109,Type B,N,Type C
+110,Training Name 110,Group 1,Y,Group 2
+111,Training Name 111,Type B,N,Group 2
+112,Training Name 112,Premium,N,Type B
+113,Training Name 113,Type C,N,Group 1
+114,Training Name 114,Premium,N,Premium
+115,Training Name 115,Group 1,Y,Group 2
+116,Training Name 116,Type B,N,Standard
+117,Training Name 117,Standard,Y,Standard
+118,Training Name 118,Group 1,Y,Type B
+119,Training Name 119,Type B,Y,Group 2
+120,Training Name 120,Group 1,Y,Premium
+121,Training Name 121,Group 1,N,Type C
+122,Training Name 122,Type B,Y,Group 2
+123,Training Name 123,Type A,Y,Type C
+124,Training Name 124,Type C,N,Standard
+125,Training Name 125,Type B,Y,Premium

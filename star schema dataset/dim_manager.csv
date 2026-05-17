@@ -1,0 +1,126 @@
+manager_id,manager_name,manager_grade,manager_department,manager_location
+1,Manager Name 1,Group 2,Standard,Hyderabad
+2,Manager Name 2,Group 2,Type C,Pune
+3,Manager Name 3,Group 2,Premium,Kolkata
+4,Manager Name 4,Premium,Type B,Mumbai
+5,Manager Name 5,Type A,Group 2,Bengaluru
+6,Manager Name 6,Type B,Type B,Hyderabad
+7,Manager Name 7,Premium,Type C,Hyderabad
+8,Manager Name 8,Premium,Group 1,Mumbai
+9,Manager Name 9,Type C,Group 1,Gurugram
+10,Manager Name 10,Group 2,Type B,Delhi
+11,Manager Name 11,Type C,Standard,Mumbai
+12,Manager Name 12,Standard,Premium,Pune
+13,Manager Name 13,Type A,Group 1,Kolkata
+14,Manager Name 14,Group 1,Group 2,Gurugram
+15,Manager Name 15,Type A,Standard,Pune
+16,Manager Name 16,Standard,Type B,Mumbai
+17,Manager Name 17,Group 1,Premium,Kolkata
+18,Manager Name 18,Standard,Premium,Chennai
+19,Manager Name 19,Group 2,Premium,Mumbai
+20,Manager Name 20,Group 2,Type A,Delhi
+21,Manager Name 21,Type B,Premium,Gurugram
+22,Manager Name 22,Type C,Type A,Mumbai
+23,Manager Name 23,Standard,Type C,Pune
+24,Manager Name 24,Type B,Premium,Chennai
+25,Manager Name 25,Type A,Type B,Bengaluru
+26,Manager Name 26,Premium,Premium,Kolkata
+27,Manager Name 27,Type A,Type C,Bengaluru
+28,Manager Name 28,Group 2,Type B,Kolkata
+29,Manager Name 29,Standard,Group 2,Chennai
+30,Manager Name 30,Group 1,Premium,Bengaluru
+31,Manager Name 31,Premium,Standard,Mumbai
+32,Manager Name 32,Group 2,Standard,Chennai
+33,Manager Name 33,Type A,Type A,Kolkata
+34,Manager Name 34,Type B,Premium,Mumbai
+35,Manager Name 35,Type C,Group 2,Kolkata
+36,Manager Name 36,Premium,Type C,Pune
+37,Manager Name 37,Standard,Type C,Gurugram
+38,Manager Name 38,Group 1,Type B,Chennai
+39,Manager Name 39,Group 2,Group 1,Kolkata
+40,Manager Name 40,Type B,Standard,Kolkata
+41,Manager Name 41,Type A,Premium,Hyderabad
+42,Manager Name 42,Premium,Type B,Mumbai
+43,Manager Name 43,Type A,Type C,Bengaluru
+44,Manager Name 44,Group 1,Standard,Bengaluru
+45,Manager Name 45,Standard,Group 1,Chennai
+46,Manager Name 46,Type C,Type A,Mumbai
+47,Manager Name 47,Type A,Type C,Gurugram
+48,Manager Name 48,Type C,Premium,Hyderabad
+49,Manager Name 49,Type A,Type B,Mumbai
+50,Manager Name 50,Type B,Group 1,Gurugram
+51,Manager Name 51,Group 2,Group 2,Kolkata
+52,Manager Name 52,Type A,Type A,Mumbai
+53,Manager Name 53,Type C,Group 2,Mumbai
+54,Manager Name 54,Group 2,Group 2,Chennai
+55,Manager Name 55,Premium,Group 1,Pune
+56,Manager Name 56,Type C,Group 1,Kolkata
+57,Manager Name 57,Premium,Type A,Delhi
+58,Manager Name 58,Group 2,Group 2,Bengaluru
+59,Manager Name 59,Standard,Group 1,Bengaluru
+60,Manager Name 60,Type B,Type C,Hyderabad
+61,Manager Name 61,Type C,Group 1,Bengaluru
+62,Manager Name 62,Type A,Type B,Kolkata
+63,Manager Name 63,Type C,Group 1,Hyderabad
+64,Manager Name 64,Group 1,Premium,Mumbai
+65,Manager Name 65,Type C,Type C,Delhi
+66,Manager Name 66,Standard,Standard,Gurugram
+67,Manager Name 67,Group 2,Group 2,Delhi
+68,Manager Name 68,Group 1,Type A,Bengaluru
+69,Manager Name 69,Type C,Type A,Kolkata
+70,Manager Name 70,Type C,Premium,Kolkata
+71,Manager Name 71,Premium,Premium,Chennai
+72,Manager Name 72,Group 1,Type C,Kolkata
+73,Manager Name 73,Premium,Premium,Bengaluru
+74,Manager Name 74,Type C,Type C,Delhi
+75,Manager Name 75,Group 1,Type C,Bengaluru
+76,Manager Name 76,Group 1,Type C,Hyderabad
+77,Manager Name 77,Standard,Standard,Gurugram
+78,Manager Name 78,Group 2,Premium,Delhi
+79,Manager Name 79,Type C,Group 1,Hyderabad
+80,Manager Name 80,Premium,Premium,Kolkata
+81,Manager Name 81,Type C,Type A,Delhi
+82,Manager Name 82,Group 2,Group 2,Bengaluru
+83,Manager Name 83,Standard,Premium,Pune
+84,Manager Name 84,Standard,Group 1,Delhi
+85,Manager Name 85,Group 1,Premium,Hyderabad
+86,Manager Name 86,Premium,Standard,Mumbai
+87,Manager Name 87,Premium,Premium,Kolkata
+88,Manager Name 88,Standard,Group 1,Bengaluru
+89,Manager Name 89,Standard,Type C,Delhi
+90,Manager Name 90,Type C,Standard,Bengaluru
+91,Manager Name 91,Standard,Group 1,Kolkata
+92,Manager Name 92,Type A,Group 1,Gurugram
+93,Manager Name 93,Group 2,Group 1,Kolkata
+94,Manager Name 94,Group 2,Type A,Chennai
+95,Manager Name 95,Standard,Premium,Mumbai
+96,Manager Name 96,Type A,Premium,Delhi
+97,Manager Name 97,Standard,Standard,Chennai
+98,Manager Name 98,Type B,Standard,Pune
+99,Manager Name 99,Group 2,Standard,Kolkata
+100,Manager Name 100,Premium,Type C,Kolkata
+101,Manager Name 101,Type A,Type A,Mumbai
+102,Manager Name 102,Type C,Type B,Delhi
+103,Manager Name 103,Group 1,Type C,Kolkata
+104,Manager Name 104,Group 1,Premium,Bengaluru
+105,Manager Name 105,Type C,Type A,Gurugram
+106,Manager Name 106,Type A,Type C,Kolkata
+107,Manager Name 107,Type A,Type A,Bengaluru
+108,Manager Name 108,Type C,Type C,Chennai
+109,Manager Name 109,Group 1,Premium,Delhi
+110,Manager Name 110,Group 2,Group 1,Chennai
+111,Manager Name 111,Group 1,Type A,Gurugram
+112,Manager Name 112,Standard,Standard,Gurugram
+113,Manager Name 113,Type C,Type A,Hyderabad
+114,Manager Name 114,Type A,Premium,Mumbai
+115,Manager Name 115,Type A,Premium,Chennai
+116,Manager Name 116,Standard,Type A,Bengaluru
+117,Manager Name 117,Standard,Type B,Bengaluru
+118,Manager Name 118,Group 2,Type B,Chennai
+119,Manager Name 119,Group 2,Group 1,Gurugram
+120,Manager Name 120,Type B,Premium,Kolkata
+121,Manager Name 121,Standard,Type B,Bengaluru
+122,Manager Name 122,Standard,Standard,Kolkata
+123,Manager Name 123,Group 1,Type A,Delhi
+124,Manager Name 124,Group 1,Group 2,Kolkata
+125,Manager Name 125,Group 1,Type A,Delhi

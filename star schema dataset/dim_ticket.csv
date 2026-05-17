@@ -1,0 +1,126 @@
+ticket_id,ticket_number,ticket_type,ticket_priority,ticket_status
+1,Premium,Type B,High,Planned
+2,Group 1,Type B,Critical,Active
+3,Standard,Type B,Medium,Closed
+4,Type C,Type C,Low,Closed
+5,Type B,Premium,Medium,Planned
+6,Type A,Standard,Medium,Closed
+7,Standard,Group 2,High,Active
+8,Group 1,Type B,High,Active
+9,Group 1,Group 2,Critical,Completed
+10,Type B,Group 1,Critical,In Progress
+11,Group 1,Standard,Medium,In Progress
+12,Type A,Group 1,Medium,On Hold
+13,Premium,Type B,Critical,In Progress
+14,Type C,Type C,Critical,Cancelled
+15,Group 1,Group 2,Low,On Hold
+16,Group 1,Standard,Low,Closed
+17,Group 2,Type B,Medium,On Hold
+18,Type C,Type C,Low,Cancelled
+19,Group 2,Premium,Critical,Active
+20,Standard,Type B,Medium,Planned
+21,Type B,Type A,Medium,On Hold
+22,Group 1,Type A,High,Planned
+23,Standard,Type B,Critical,Closed
+24,Type C,Type C,Critical,Completed
+25,Premium,Group 1,Low,On Hold
+26,Group 1,Type B,Medium,Planned
+27,Standard,Group 2,Low,Planned
+28,Premium,Type A,High,Completed
+29,Standard,Type A,Critical,In Progress
+30,Premium,Type A,Medium,On Hold
+31,Type B,Group 2,Critical,Completed
+32,Group 1,Type A,Critical,Completed
+33,Standard,Group 1,Critical,In Progress
+34,Type A,Type C,Critical,On Hold
+35,Standard,Standard,Low,Cancelled
+36,Premium,Premium,Critical,Cancelled
+37,Type C,Premium,Critical,Completed
+38,Type C,Premium,High,Active
+39,Premium,Type B,Critical,Cancelled
+40,Premium,Group 1,Low,Closed
+41,Type A,Type C,High,Closed
+42,Group 2,Premium,Critical,Planned
+43,Type A,Group 1,High,Active
+44,Type A,Premium,Critical,Planned
+45,Type C,Type A,High,On Hold
+46,Group 1,Type C,High,In Progress
+47,Premium,Type A,High,Closed
+48,Type C,Type C,Critical,Active
+49,Group 1,Type C,High,Completed
+50,Type A,Group 2,Low,On Hold
+51,Standard,Type A,Critical,Closed
+52,Type B,Type A,Low,Closed
+53,Standard,Type B,Critical,Planned
+54,Type C,Type C,Critical,Completed
+55,Group 2,Type B,Critical,Active
+56,Type A,Type C,High,Active
+57,Type B,Group 2,Low,Planned
+58,Group 2,Standard,Low,On Hold
+59,Standard,Standard,High,Planned
+60,Group 1,Type A,Medium,Completed
+61,Type C,Standard,Low,In Progress
+62,Group 1,Type A,Medium,Cancelled
+63,Type C,Type C,Medium,Completed
+64,Premium,Type A,High,Cancelled
+65,Group 1,Type B,Critical,On Hold
+66,Standard,Standard,Medium,On Hold
+67,Group 2,Standard,Low,Cancelled
+68,Group 1,Type B,High,On Hold
+69,Type A,Group 1,Medium,Active
+70,Premium,Group 1,Medium,On Hold
+71,Type C,Group 1,High,Active
+72,Type B,Type B,Low,Completed
+73,Type C,Type B,Low,Cancelled
+74,Type C,Standard,Critical,Cancelled
+75,Group 1,Standard,High,Cancelled
+76,Group 1,Group 1,Low,On Hold
+77,Type C,Type C,High,In Progress
+78,Group 1,Type B,Critical,In Progress
+79,Standard,Group 1,Medium,Cancelled
+80,Standard,Type B,Critical,On Hold
+81,Group 1,Type A,Low,Completed
+82,Group 1,Group 2,High,Active
+83,Type B,Standard,High,On Hold
+84,Type C,Premium,High,Planned
+85,Standard,Group 1,Low,Closed
+86,Group 2,Group 2,Medium,Cancelled
+87,Type C,Group 2,Critical,Planned
+88,Premium,Type A,High,Cancelled
+89,Standard,Group 1,Medium,Planned
+90,Group 2,Type B,Critical,Cancelled
+91,Premium,Type A,Low,Planned
+92,Type B,Type B,Low,Cancelled
+93,Type C,Type B,Medium,In Progress
+94,Premium,Standard,Critical,Cancelled
+95,Group 1,Type C,Medium,Planned
+96,Group 2,Type C,High,In Progress
+97,Type C,Standard,Low,Completed
+98,Standard,Standard,High,Cancelled
+99,Group 2,Group 2,Critical,Closed
+100,Premium,Group 1,Critical,In Progress
+101,Group 1,Type C,Critical,Closed
+102,Premium,Type B,Critical,On Hold
+103,Type A,Group 2,High,In Progress
+104,Group 1,Standard,Medium,Completed
+105,Type A,Group 1,Critical,Planned
+106,Group 1,Type B,Low,Cancelled
+107,Type B,Type B,Low,Cancelled
+108,Group 2,Standard,Critical,Active
+109,Type C,Group 2,Medium,Closed
+110,Group 2,Standard,Critical,Completed
+111,Type A,Type C,Low,Completed
+112,Group 2,Premium,Critical,Cancelled
+113,Group 2,Premium,Medium,In Progress
+114,Type B,Group 1,High,Completed
+115,Premium,Type B,Medium,Planned
+116,Standard,Type B,High,Closed
+117,Type C,Type A,Low,Closed
+118,Group 2,Group 1,Critical,Closed
+119,Standard,Group 2,Critical,Closed
+120,Premium,Type B,Critical,Cancelled
+121,Standard,Type A,High,In Progress
+122,Type B,Type B,Critical,Completed
+123,Type A,Type A,Low,Completed
+124,Standard,Group 1,Critical,In Progress
+125,Group 1,Type A,Critical,On Hold

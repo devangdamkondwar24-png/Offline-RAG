@@ -1,0 +1,126 @@
+kpi_id,kpi_name,kpi_category,target_value
+1,Kpi Name 1,Premium,33.05
+2,Kpi Name 2,Group 2,74.6
+3,Kpi Name 3,Type C,28.13
+4,Kpi Name 4,Type B,10.87
+5,Kpi Name 5,Standard,58.04
+6,Kpi Name 6,Group 1,29.83
+7,Kpi Name 7,Type A,23.0
+8,Kpi Name 8,Group 1,56.54
+9,Kpi Name 9,Group 1,29.16
+10,Kpi Name 10,Standard,53.79
+11,Kpi Name 11,Type B,38.86
+12,Kpi Name 12,Group 1,73.03
+13,Kpi Name 13,Type C,76.51
+14,Kpi Name 14,Standard,11.72
+15,Kpi Name 15,Type B,58.21
+16,Kpi Name 16,Type A,40.34
+17,Kpi Name 17,Type B,45.26
+18,Kpi Name 18,Group 1,56.75
+19,Kpi Name 19,Standard,31.75
+20,Kpi Name 20,Type B,81.16
+21,Kpi Name 21,Type A,10.44
+22,Kpi Name 22,Type B,21.56
+23,Kpi Name 23,Group 1,59.75
+24,Kpi Name 24,Type A,14.99
+25,Kpi Name 25,Group 2,83.97
+26,Kpi Name 26,Group 2,72.58
+27,Kpi Name 27,Group 2,76.3
+28,Kpi Name 28,Type A,76.97
+29,Kpi Name 29,Type C,41.77
+30,Kpi Name 30,Standard,34.45
+31,Kpi Name 31,Type B,4.61
+32,Kpi Name 32,Standard,56.97
+33,Kpi Name 33,Group 1,87.27
+34,Kpi Name 34,Type C,69.35
+35,Kpi Name 35,Premium,56.68
+36,Kpi Name 36,Group 1,55.01
+37,Kpi Name 37,Type C,95.99
+38,Kpi Name 38,Type B,32.86
+39,Kpi Name 39,Standard,48.82
+40,Kpi Name 40,Group 2,86.01
+41,Kpi Name 41,Standard,9.06
+42,Kpi Name 42,Type A,43.14
+43,Kpi Name 43,Type A,38.19
+44,Kpi Name 44,Premium,2.35
+45,Kpi Name 45,Group 2,75.07
+46,Kpi Name 46,Type B,20.54
+47,Kpi Name 47,Premium,97.22
+48,Kpi Name 48,Type A,88.66
+49,Kpi Name 49,Group 1,17.9
+50,Kpi Name 50,Premium,52.93
+51,Kpi Name 51,Type B,75.15
+52,Kpi Name 52,Group 2,42.4
+53,Kpi Name 53,Type A,30.38
+54,Kpi Name 54,Group 1,99.58
+55,Kpi Name 55,Standard,92.28
+56,Kpi Name 56,Standard,27.84
+57,Kpi Name 57,Type C,61.89
+58,Kpi Name 58,Type C,56.82
+59,Kpi Name 59,Type B,15.01
+60,Kpi Name 60,Group 2,68.82
+61,Kpi Name 61,Premium,61.79
+62,Kpi Name 62,Standard,37.75
+63,Kpi Name 63,Group 2,25.87
+64,Kpi Name 64,Group 1,21.85
+65,Kpi Name 65,Type C,92.78
+66,Kpi Name 66,Standard,99.62
+67,Kpi Name 67,Type B,17.26
+68,Kpi Name 68,Standard,83.11
+69,Kpi Name 69,Type A,32.45
+70,Kpi Name 70,Type B,15.88
+71,Kpi Name 71,Type A,99.34
+72,Kpi Name 72,Type A,31.87
+73,Kpi Name 73,Type B,20.73
+74,Kpi Name 74,Type A,54.24
+75,Kpi Name 75,Type C,10.38
+76,Kpi Name 76,Group 2,47.4
+77,Kpi Name 77,Type B,7.61
+78,Kpi Name 78,Standard,56.36
+79,Kpi Name 79,Type B,35.15
+80,Kpi Name 80,Type A,92.86
+81,Kpi Name 81,Type C,29.13
+82,Kpi Name 82,Premium,43.19
+83,Kpi Name 83,Standard,31.27
+84,Kpi Name 84,Group 2,76.93
+85,Kpi Name 85,Type C,56.55
+86,Kpi Name 86,Standard,66.28
+87,Kpi Name 87,Type A,59.67
+88,Kpi Name 88,Type A,73.34
+89,Kpi Name 89,Type C,18.65
+90,Kpi Name 90,Group 2,11.13
+91,Kpi Name 91,Premium,52.71
+92,Kpi Name 92,Standard,76.84
+93,Kpi Name 93,Type C,57.99
+94,Kpi Name 94,Premium,59.62
+95,Kpi Name 95,Type C,96.7
+96,Kpi Name 96,Standard,87.26
+97,Kpi Name 97,Standard,91.01
+98,Kpi Name 98,Type B,17.64
+99,Kpi Name 99,Premium,23.95
+100,Kpi Name 100,Type B,10.04
+101,Kpi Name 101,Premium,61.88
+102,Kpi Name 102,Type B,17.32
+103,Kpi Name 103,Premium,1.02
+104,Kpi Name 104,Type A,89.7
+105,Kpi Name 105,Type A,14.56
+106,Kpi Name 106,Premium,44.53
+107,Kpi Name 107,Standard,47.7
+108,Kpi Name 108,Type C,50.54
+109,Kpi Name 109,Type A,24.84
+110,Kpi Name 110,Group 1,38.35
+111,Kpi Name 111,Group 1,70.92
+112,Kpi Name 112,Type C,31.86
+113,Kpi Name 113,Group 2,32.38
+114,Kpi Name 114,Type A,88.45
+115,Kpi Name 115,Premium,22.18
+116,Kpi Name 116,Type B,94.6
+117,Kpi Name 117,Premium,28.5
+118,Kpi Name 118,Type B,84.15
+119,Kpi Name 119,Group 2,44.72
+120,Kpi Name 120,Standard,79.11
+121,Kpi Name 121,Standard,12.9
+122,Kpi Name 122,Group 1,65.56
+123,Kpi Name 123,Type B,3.5
+124,Kpi Name 124,Type C,85.68
+125,Kpi Name 125,Premium,67.33

@@ -1,0 +1,126 @@
+profit_center_id,profit_center_code,profit_center_name,profit_center_region
+1,Group 1,Profit Center Name 1,EMEIA
+2,Type A,Profit Center Name 2,South
+3,Group 1,Profit Center Name 3,APAC
+4,Type B,Profit Center Name 4,South
+5,Group 2,Profit Center Name 5,East
+6,Group 1,Profit Center Name 6,South
+7,Group 1,Profit Center Name 7,North
+8,Type B,Profit Center Name 8,Central
+9,Type B,Profit Center Name 9,APAC
+10,Group 1,Profit Center Name 10,EMEIA
+11,Type C,Profit Center Name 11,EMEIA
+12,Group 1,Profit Center Name 12,East
+13,Group 2,Profit Center Name 13,Central
+14,Type A,Profit Center Name 14,APAC
+15,Standard,Profit Center Name 15,APAC
+16,Type B,Profit Center Name 16,East
+17,Type C,Profit Center Name 17,Americas
+18,Type A,Profit Center Name 18,EMEIA
+19,Premium,Profit Center Name 19,West
+20,Type A,Profit Center Name 20,West
+21,Type C,Profit Center Name 21,North
+22,Type B,Profit Center Name 22,Americas
+23,Group 1,Profit Center Name 23,EMEIA
+24,Type A,Profit Center Name 24,East
+25,Standard,Profit Center Name 25,West
+26,Group 1,Profit Center Name 26,Central
+27,Type A,Profit Center Name 27,Americas
+28,Group 1,Profit Center Name 28,APAC
+29,Premium,Profit Center Name 29,East
+30,Type C,Profit Center Name 30,Americas
+31,Group 2,Profit Center Name 31,Americas
+32,Type B,Profit Center Name 32,South
+33,Type A,Profit Center Name 33,North
+34,Type B,Profit Center Name 34,East
+35,Type C,Profit Center Name 35,North
+36,Premium,Profit Center Name 36,West
+37,Type A,Profit Center Name 37,EMEIA
+38,Group 1,Profit Center Name 38,North
+39,Group 1,Profit Center Name 39,APAC
+40,Type C,Profit Center Name 40,Central
+41,Group 1,Profit Center Name 41,South
+42,Premium,Profit Center Name 42,Americas
+43,Type B,Profit Center Name 43,East
+44,Standard,Profit Center Name 44,East
+45,Type B,Profit Center Name 45,Central
+46,Premium,Profit Center Name 46,South
+47,Premium,Profit Center Name 47,Central
+48,Standard,Profit Center Name 48,West
+49,Standard,Profit Center Name 49,Americas
+50,Type B,Profit Center Name 50,APAC
+51,Standard,Profit Center Name 51,South
+52,Standard,Profit Center Name 52,East
+53,Type B,Profit Center Name 53,East
+54,Type B,Profit Center Name 54,South
+55,Type B,Profit Center Name 55,Americas
+56,Type A,Profit Center Name 56,Central
+57,Type B,Profit Center Name 57,East
+58,Group 1,Profit Center Name 58,North
+59,Group 2,Profit Center Name 59,West
+60,Type A,Profit Center Name 60,North
+61,Group 1,Profit Center Name 61,Americas
+62,Group 2,Profit Center Name 62,Central
+63,Standard,Profit Center Name 63,West
+64,Type B,Profit Center Name 64,EMEIA
+65,Group 1,Profit Center Name 65,APAC
+66,Type A,Profit Center Name 66,Americas
+67,Standard,Profit Center Name 67,North
+68,Type C,Profit Center Name 68,South
+69,Type C,Profit Center Name 69,EMEIA
+70,Type C,Profit Center Name 70,EMEIA
+71,Standard,Profit Center Name 71,Americas
+72,Type B,Profit Center Name 72,EMEIA
+73,Type A,Profit Center Name 73,East
+74,Type A,Profit Center Name 74,North
+75,Type A,Profit Center Name 75,EMEIA
+76,Type B,Profit Center Name 76,Central
+77,Group 1,Profit Center Name 77,Central
+78,Group 2,Profit Center Name 78,South
+79,Group 1,Profit Center Name 79,East
+80,Type C,Profit Center Name 80,APAC
+81,Type C,Profit Center Name 81,EMEIA
+82,Type C,Profit Center Name 82,South
+83,Type A,Profit Center Name 83,North
+84,Standard,Profit Center Name 84,East
+85,Type C,Profit Center Name 85,EMEIA
+86,Standard,Profit Center Name 86,EMEIA
+87,Standard,Profit Center Name 87,EMEIA
+88,Type B,Profit Center Name 88,Central
+89,Type B,Profit Center Name 89,Americas
+90,Type A,Profit Center Name 90,South
+91,Type B,Profit Center Name 91,South
+92,Type A,Profit Center Name 92,West
+93,Type B,Profit Center Name 93,APAC
+94,Type A,Profit Center Name 94,South
+95,Group 2,Profit Center Name 95,EMEIA
+96,Type C,Profit Center Name 96,APAC
+97,Premium,Profit Center Name 97,West
+98,Group 2,Profit Center Name 98,East
+99,Type A,Profit Center Name 99,East
+100,Type B,Profit Center Name 100,Americas
+101,Group 2,Profit Center Name 101,Central
+102,Premium,Profit Center Name 102,EMEIA
+103,Type C,Profit Center Name 103,APAC
+104,Standard,Profit Center Name 104,South
+105,Group 1,Profit Center Name 105,South
+106,Group 1,Profit Center Name 106,Americas
+107,Group 2,Profit Center Name 107,North
+108,Type B,Profit Center Name 108,Central
+109,Standard,Profit Center Name 109,East
+110,Type C,Profit Center Name 110,North
+111,Group 2,Profit Center Name 111,North
+112,Premium,Profit Center Name 112,West
+113,Standard,Profit Center Name 113,Americas
+114,Group 1,Profit Center Name 114,South
+115,Type B,Profit Center Name 115,APAC
+116,Premium,Profit Center Name 116,Americas
+117,Group 2,Profit Center Name 117,Americas
+118,Group 1,Profit Center Name 118,Central
+119,Type B,Profit Center Name 119,East
+120,Type A,Profit Center Name 120,East
+121,Group 2,Profit Center Name 121,West
+122,Group 2,Profit Center Name 122,North
+123,Premium,Profit Center Name 123,APAC
+124,Group 2,Profit Center Name 124,Central
+125,Type C,Profit Center Name 125,West

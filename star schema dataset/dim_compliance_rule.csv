@@ -1,0 +1,126 @@
+compliance_rule_id,rule_name,regulation_name,compliance_domain
+1,Rule Name 1,Regulation Name 1,Standard
+2,Rule Name 2,Regulation Name 2,Group 2
+3,Rule Name 3,Regulation Name 3,Group 1
+4,Rule Name 4,Regulation Name 4,Premium
+5,Rule Name 5,Regulation Name 5,Type A
+6,Rule Name 6,Regulation Name 6,Group 2
+7,Rule Name 7,Regulation Name 7,Premium
+8,Rule Name 8,Regulation Name 8,Group 2
+9,Rule Name 9,Regulation Name 9,Type B
+10,Rule Name 10,Regulation Name 10,Type A
+11,Rule Name 11,Regulation Name 11,Standard
+12,Rule Name 12,Regulation Name 12,Standard
+13,Rule Name 13,Regulation Name 13,Group 2
+14,Rule Name 14,Regulation Name 14,Group 2
+15,Rule Name 15,Regulation Name 15,Type B
+16,Rule Name 16,Regulation Name 16,Type C
+17,Rule Name 17,Regulation Name 17,Standard
+18,Rule Name 18,Regulation Name 18,Premium
+19,Rule Name 19,Regulation Name 19,Standard
+20,Rule Name 20,Regulation Name 20,Standard
+21,Rule Name 21,Regulation Name 21,Premium
+22,Rule Name 22,Regulation Name 22,Standard
+23,Rule Name 23,Regulation Name 23,Standard
+24,Rule Name 24,Regulation Name 24,Type C
+25,Rule Name 25,Regulation Name 25,Type A
+26,Rule Name 26,Regulation Name 26,Type B
+27,Rule Name 27,Regulation Name 27,Group 1
+28,Rule Name 28,Regulation Name 28,Type B
+29,Rule Name 29,Regulation Name 29,Group 1
+30,Rule Name 30,Regulation Name 30,Premium
+31,Rule Name 31,Regulation Name 31,Type C
+32,Rule Name 32,Regulation Name 32,Type A
+33,Rule Name 33,Regulation Name 33,Premium
+34,Rule Name 34,Regulation Name 34,Standard
+35,Rule Name 35,Regulation Name 35,Group 1
+36,Rule Name 36,Regulation Name 36,Type C
+37,Rule Name 37,Regulation Name 37,Group 2
+38,Rule Name 38,Regulation Name 38,Standard
+39,Rule Name 39,Regulation Name 39,Type A
+40,Rule Name 40,Regulation Name 40,Group 1
+41,Rule Name 41,Regulation Name 41,Premium
+42,Rule Name 42,Regulation Name 42,Premium
+43,Rule Name 43,Regulation Name 43,Type B
+44,Rule Name 44,Regulation Name 44,Standard
+45,Rule Name 45,Regulation Name 45,Group 1
+46,Rule Name 46,Regulation Name 46,Standard
+47,Rule Name 47,Regulation Name 47,Group 2
+48,Rule Name 48,Regulation Name 48,Type A
+49,Rule Name 49,Regulation Name 49,Type A
+50,Rule Name 50,Regulation Name 50,Type B
+51,Rule Name 51,Regulation Name 51,Standard
+52,Rule Name 52,Regulation Name 52,Type B
+53,Rule Name 53,Regulation Name 53,Group 1
+54,Rule Name 54,Regulation Name 54,Standard
+55,Rule Name 55,Regulation Name 55,Group 2
+56,Rule Name 56,Regulation Name 56,Premium
+57,Rule Name 57,Regulation Name 57,Type B
+58,Rule Name 58,Regulation Name 58,Group 2
+59,Rule Name 59,Regulation Name 59,Group 1
+60,Rule Name 60,Regulation Name 60,Type B
+61,Rule Name 61,Regulation Name 61,Type C
+62,Rule Name 62,Regulation Name 62,Type B
+63,Rule Name 63,Regulation Name 63,Type B
+64,Rule Name 64,Regulation Name 64,Standard
+65,Rule Name 65,Regulation Name 65,Group 2
+66,Rule Name 66,Regulation Name 66,Type A
+67,Rule Name 67,Regulation Name 67,Type C
+68,Rule Name 68,Regulation Name 68,Premium
+69,Rule Name 69,Regulation Name 69,Type C
+70,Rule Name 70,Regulation Name 70,Type A
+71,Rule Name 71,Regulation Name 71,Type C
+72,Rule Name 72,Regulation Name 72,Type C
+73,Rule Name 73,Regulation Name 73,Group 2
+74,Rule Name 74,Regulation Name 74,Premium
+75,Rule Name 75,Regulation Name 75,Premium
+76,Rule Name 76,Regulation Name 76,Type A
+77,Rule Name 77,Regulation Name 77,Standard
+78,Rule Name 78,Regulation Name 78,Group 1
+79,Rule Name 79,Regulation Name 79,Standard
+80,Rule Name 80,Regulation Name 80,Group 1
+81,Rule Name 81,Regulation Name 81,Group 1
+82,Rule Name 82,Regulation Name 82,Group 1
+83,Rule Name 83,Regulation Name 83,Type C
+84,Rule Name 84,Regulation Name 84,Type C
+85,Rule Name 85,Regulation Name 85,Premium
+86,Rule Name 86,Regulation Name 86,Group 2
+87,Rule Name 87,Regulation Name 87,Group 1
+88,Rule Name 88,Regulation Name 88,Group 2
+89,Rule Name 89,Regulation Name 89,Premium
+90,Rule Name 90,Regulation Name 90,Type C
+91,Rule Name 91,Regulation Name 91,Type A
+92,Rule Name 92,Regulation Name 92,Type B
+93,Rule Name 93,Regulation Name 93,Group 1
+94,Rule Name 94,Regulation Name 94,Group 1
+95,Rule Name 95,Regulation Name 95,Type C
+96,Rule Name 96,Regulation Name 96,Type B
+97,Rule Name 97,Regulation Name 97,Group 2
+98,Rule Name 98,Regulation Name 98,Group 2
+99,Rule Name 99,Regulation Name 99,Type B
+100,Rule Name 100,Regulation Name 100,Group 2
+101,Rule Name 101,Regulation Name 101,Group 1
+102,Rule Name 102,Regulation Name 102,Group 1
+103,Rule Name 103,Regulation Name 103,Type C
+104,Rule Name 104,Regulation Name 104,Premium
+105,Rule Name 105,Regulation Name 105,Standard
+106,Rule Name 106,Regulation Name 106,Standard
+107,Rule Name 107,Regulation Name 107,Standard
+108,Rule Name 108,Regulation Name 108,Group 1
+109,Rule Name 109,Regulation Name 109,Standard
+110,Rule Name 110,Regulation Name 110,Type C
+111,Rule Name 111,Regulation Name 111,Standard
+112,Rule Name 112,Regulation Name 112,Group 2
+113,Rule Name 113,Regulation Name 113,Premium
+114,Rule Name 114,Regulation Name 114,Type A
+115,Rule Name 115,Regulation Name 115,Type A
+116,Rule Name 116,Regulation Name 116,Premium
+117,Rule Name 117,Regulation Name 117,Premium
+118,Rule Name 118,Regulation Name 118,Type A
+119,Rule Name 119,Regulation Name 119,Type A
+120,Rule Name 120,Regulation Name 120,Standard
+121,Rule Name 121,Regulation Name 121,Type A
+122,Rule Name 122,Regulation Name 122,Group 2
+123,Rule Name 123,Regulation Name 123,Group 1
+124,Rule Name 124,Regulation Name 124,Type A
+125,Rule Name 125,Regulation Name 125,Group 1

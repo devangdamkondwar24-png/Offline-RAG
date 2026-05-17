@@ -1,0 +1,126 @@
+dashboard_id,dashboard_name,dashboard_domain,refresh_frequency
+1,Dashboard Name 1,Type B,Group 1
+2,Dashboard Name 2,Group 1,Group 1
+3,Dashboard Name 3,Group 1,Type B
+4,Dashboard Name 4,Premium,Type A
+5,Dashboard Name 5,Group 2,Standard
+6,Dashboard Name 6,Premium,Type C
+7,Dashboard Name 7,Group 1,Group 2
+8,Dashboard Name 8,Group 2,Type B
+9,Dashboard Name 9,Group 1,Type A
+10,Dashboard Name 10,Group 1,Standard
+11,Dashboard Name 11,Group 2,Type C
+12,Dashboard Name 12,Type C,Type A
+13,Dashboard Name 13,Type C,Type A
+14,Dashboard Name 14,Type B,Type B
+15,Dashboard Name 15,Group 2,Type C
+16,Dashboard Name 16,Standard,Group 1
+17,Dashboard Name 17,Type B,Type A
+18,Dashboard Name 18,Premium,Standard
+19,Dashboard Name 19,Type B,Standard
+20,Dashboard Name 20,Type C,Type C
+21,Dashboard Name 21,Standard,Premium
+22,Dashboard Name 22,Premium,Type A
+23,Dashboard Name 23,Type C,Group 2
+24,Dashboard Name 24,Premium,Group 1
+25,Dashboard Name 25,Type A,Group 2
+26,Dashboard Name 26,Group 2,Group 1
+27,Dashboard Name 27,Type B,Type C
+28,Dashboard Name 28,Premium,Type C
+29,Dashboard Name 29,Type B,Group 2
+30,Dashboard Name 30,Type C,Group 2
+31,Dashboard Name 31,Type A,Group 1
+32,Dashboard Name 32,Type C,Type B
+33,Dashboard Name 33,Type A,Standard
+34,Dashboard Name 34,Type B,Standard
+35,Dashboard Name 35,Type C,Type C
+36,Dashboard Name 36,Group 1,Group 1
+37,Dashboard Name 37,Type C,Type A
+38,Dashboard Name 38,Type C,Standard
+39,Dashboard Name 39,Premium,Standard
+40,Dashboard Name 40,Group 1,Standard
+41,Dashboard Name 41,Type A,Type C
+42,Dashboard Name 42,Group 2,Type A
+43,Dashboard Name 43,Type B,Premium
+44,Dashboard Name 44,Group 2,Type A
+45,Dashboard Name 45,Standard,Group 2
+46,Dashboard Name 46,Type A,Type C
+47,Dashboard Name 47,Group 1,Type B
+48,Dashboard Name 48,Group 1,Group 1
+49,Dashboard Name 49,Group 1,Type A
+50,Dashboard Name 50,Standard,Standard
+51,Dashboard Name 51,Type C,Standard
+52,Dashboard Name 52,Group 1,Type C
+53,Dashboard Name 53,Type C,Premium
+54,Dashboard Name 54,Group 2,Premium
+55,Dashboard Name 55,Premium,Group 1
+56,Dashboard Name 56,Group 1,Standard
+57,Dashboard Name 57,Type C,Type B
+58,Dashboard Name 58,Type C,Standard
+59,Dashboard Name 59,Type C,Group 2
+60,Dashboard Name 60,Type B,Group 1
+61,Dashboard Name 61,Type C,Type C
+62,Dashboard Name 62,Type A,Group 1
+63,Dashboard Name 63,Standard,Type A
+64,Dashboard Name 64,Premium,Standard
+65,Dashboard Name 65,Type C,Premium
+66,Dashboard Name 66,Group 2,Type A
+67,Dashboard Name 67,Type A,Premium
+68,Dashboard Name 68,Type B,Premium
+69,Dashboard Name 69,Premium,Type A
+70,Dashboard Name 70,Type B,Type A
+71,Dashboard Name 71,Type B,Type C
+72,Dashboard Name 72,Type A,Type B
+73,Dashboard Name 73,Group 2,Premium
+74,Dashboard Name 74,Type B,Premium
+75,Dashboard Name 75,Type A,Premium
+76,Dashboard Name 76,Type A,Type A
+77,Dashboard Name 77,Standard,Type A
+78,Dashboard Name 78,Standard,Premium
+79,Dashboard Name 79,Type C,Premium
+80,Dashboard Name 80,Group 2,Type A
+81,Dashboard Name 81,Type B,Group 2
+82,Dashboard Name 82,Standard,Premium
+83,Dashboard Name 83,Group 1,Standard
+84,Dashboard Name 84,Premium,Type C
+85,Dashboard Name 85,Premium,Standard
+86,Dashboard Name 86,Type A,Group 2
+87,Dashboard Name 87,Type A,Type A
+88,Dashboard Name 88,Standard,Type B
+89,Dashboard Name 89,Type B,Standard
+90,Dashboard Name 90,Type A,Type B
+91,Dashboard Name 91,Type A,Standard
+92,Dashboard Name 92,Type A,Type A
+93,Dashboard Name 93,Group 1,Premium
+94,Dashboard Name 94,Standard,Type B
+95,Dashboard Name 95,Type B,Type A
+96,Dashboard Name 96,Standard,Type A
+97,Dashboard Name 97,Group 1,Type C
+98,Dashboard Name 98,Standard,Group 2
+99,Dashboard Name 99,Type B,Group 1
+100,Dashboard Name 100,Premium,Type B
+101,Dashboard Name 101,Standard,Group 1
+102,Dashboard Name 102,Group 2,Standard
+103,Dashboard Name 103,Type B,Group 1
+104,Dashboard Name 104,Type C,Standard
+105,Dashboard Name 105,Standard,Group 2
+106,Dashboard Name 106,Premium,Premium
+107,Dashboard Name 107,Type A,Group 1
+108,Dashboard Name 108,Type B,Group 2
+109,Dashboard Name 109,Type A,Type A
+110,Dashboard Name 110,Type B,Type B
+111,Dashboard Name 111,Type C,Type B
+112,Dashboard Name 112,Group 2,Group 2
+113,Dashboard Name 113,Type B,Standard
+114,Dashboard Name 114,Type A,Standard
+115,Dashboard Name 115,Premium,Type A
+116,Dashboard Name 116,Type B,Type B
+117,Dashboard Name 117,Premium,Type C
+118,Dashboard Name 118,Premium,Type B
+119,Dashboard Name 119,Type B,Group 1
+120,Dashboard Name 120,Standard,Premium
+121,Dashboard Name 121,Group 2,Type C
+122,Dashboard Name 122,Group 2,Group 1
+123,Dashboard Name 123,Group 2,Standard
+124,Dashboard Name 124,Type C,Type B
+125,Dashboard Name 125,Group 1,Type C

@@ -1,0 +1,126 @@
+vendor_id,vendor_name,vendor_category,vendor_country,vendor_risk
+1,Vendor Name 1,Type B,India,Low
+2,Vendor Name 2,Type A,Canada,Low
+3,Vendor Name 3,Standard,Germany,Critical
+4,Vendor Name 4,Group 1,India,High
+5,Vendor Name 5,Type C,Germany,Low
+6,Vendor Name 6,Standard,Germany,High
+7,Vendor Name 7,Type C,United States,High
+8,Vendor Name 8,Type C,Singapore,Low
+9,Vendor Name 9,Type A,Singapore,High
+10,Vendor Name 10,Group 1,India,Medium
+11,Vendor Name 11,Type B,Singapore,High
+12,Vendor Name 12,Standard,Canada,Critical
+13,Vendor Name 13,Premium,India,Medium
+14,Vendor Name 14,Group 1,United Kingdom,Critical
+15,Vendor Name 15,Premium,Singapore,Critical
+16,Vendor Name 16,Premium,UAE,Low
+17,Vendor Name 17,Premium,Australia,High
+18,Vendor Name 18,Group 2,India,Medium
+19,Vendor Name 19,Group 2,Singapore,High
+20,Vendor Name 20,Type A,United Kingdom,High
+21,Vendor Name 21,Premium,India,High
+22,Vendor Name 22,Group 1,United Kingdom,Critical
+23,Vendor Name 23,Type B,United States,High
+24,Vendor Name 24,Standard,Singapore,Low
+25,Vendor Name 25,Type C,UAE,Low
+26,Vendor Name 26,Group 1,Germany,High
+27,Vendor Name 27,Group 1,Australia,Medium
+28,Vendor Name 28,Group 2,Australia,Medium
+29,Vendor Name 29,Type A,Singapore,Low
+30,Vendor Name 30,Premium,Germany,Low
+31,Vendor Name 31,Group 1,India,Critical
+32,Vendor Name 32,Group 2,United Kingdom,Medium
+33,Vendor Name 33,Type C,Canada,High
+34,Vendor Name 34,Premium,Singapore,Medium
+35,Vendor Name 35,Premium,United States,Medium
+36,Vendor Name 36,Type B,India,Critical
+37,Vendor Name 37,Group 1,United States,Low
+38,Vendor Name 38,Type C,India,Low
+39,Vendor Name 39,Type C,Canada,Low
+40,Vendor Name 40,Type A,Australia,Low
+41,Vendor Name 41,Group 2,Australia,Medium
+42,Vendor Name 42,Type C,Germany,Medium
+43,Vendor Name 43,Type C,Australia,High
+44,Vendor Name 44,Premium,Canada,Low
+45,Vendor Name 45,Type C,United Kingdom,Medium
+46,Vendor Name 46,Type C,United States,Low
+47,Vendor Name 47,Group 2,United States,Medium
+48,Vendor Name 48,Group 2,Singapore,High
+49,Vendor Name 49,Type C,United Kingdom,High
+50,Vendor Name 50,Group 2,Germany,Medium
+51,Vendor Name 51,Type A,Australia,High
+52,Vendor Name 52,Group 2,Canada,Low
+53,Vendor Name 53,Type B,India,Critical
+54,Vendor Name 54,Standard,India,Low
+55,Vendor Name 55,Group 1,India,Low
+56,Vendor Name 56,Group 1,UAE,Medium
+57,Vendor Name 57,Standard,Canada,High
+58,Vendor Name 58,Type C,Singapore,Medium
+59,Vendor Name 59,Standard,United States,Critical
+60,Vendor Name 60,Group 2,United Kingdom,Low
+61,Vendor Name 61,Premium,Canada,Low
+62,Vendor Name 62,Group 1,Australia,Critical
+63,Vendor Name 63,Group 1,Germany,Medium
+64,Vendor Name 64,Type B,Australia,High
+65,Vendor Name 65,Group 1,United Kingdom,High
+66,Vendor Name 66,Premium,Singapore,Critical
+67,Vendor Name 67,Group 1,India,Low
+68,Vendor Name 68,Group 1,United States,High
+69,Vendor Name 69,Group 1,Canada,Medium
+70,Vendor Name 70,Type C,Singapore,Medium
+71,Vendor Name 71,Group 2,United States,Critical
+72,Vendor Name 72,Premium,United States,High
+73,Vendor Name 73,Group 2,United States,High
+74,Vendor Name 74,Group 2,Canada,Critical
+75,Vendor Name 75,Group 2,UAE,Medium
+76,Vendor Name 76,Group 2,Germany,Medium
+77,Vendor Name 77,Group 1,UAE,Low
+78,Vendor Name 78,Type C,Germany,Critical
+79,Vendor Name 79,Premium,UAE,High
+80,Vendor Name 80,Group 2,Germany,Medium
+81,Vendor Name 81,Standard,United States,Critical
+82,Vendor Name 82,Type A,Canada,High
+83,Vendor Name 83,Group 2,United States,Critical
+84,Vendor Name 84,Type B,Australia,Critical
+85,Vendor Name 85,Type A,United States,Critical
+86,Vendor Name 86,Type C,Canada,Low
+87,Vendor Name 87,Type A,Germany,Medium
+88,Vendor Name 88,Group 2,India,Medium
+89,Vendor Name 89,Standard,United Kingdom,Critical
+90,Vendor Name 90,Group 2,Australia,Critical
+91,Vendor Name 91,Group 2,Canada,Medium
+92,Vendor Name 92,Type B,Singapore,High
+93,Vendor Name 93,Group 2,Australia,Critical
+94,Vendor Name 94,Standard,Singapore,Low
+95,Vendor Name 95,Group 2,India,Critical
+96,Vendor Name 96,Premium,United Kingdom,High
+97,Vendor Name 97,Type A,Singapore,Low
+98,Vendor Name 98,Type A,Singapore,Low
+99,Vendor Name 99,Premium,Australia,Low
+100,Vendor Name 100,Type B,UAE,Critical
+101,Vendor Name 101,Standard,Singapore,Critical
+102,Vendor Name 102,Group 1,UAE,Critical
+103,Vendor Name 103,Group 2,Germany,Medium
+104,Vendor Name 104,Group 1,United Kingdom,Medium
+105,Vendor Name 105,Group 2,UAE,High
+106,Vendor Name 106,Premium,UAE,Medium
+107,Vendor Name 107,Type C,United Kingdom,Medium
+108,Vendor Name 108,Type A,United States,Low
+109,Vendor Name 109,Type B,Canada,Critical
+110,Vendor Name 110,Type B,United States,Medium
+111,Vendor Name 111,Standard,UAE,Critical
+112,Vendor Name 112,Premium,UAE,Medium
+113,Vendor Name 113,Group 1,UAE,Critical
+114,Vendor Name 114,Group 1,Singapore,Medium
+115,Vendor Name 115,Type B,UAE,Low
+116,Vendor Name 116,Group 2,Canada,Medium
+117,Vendor Name 117,Standard,Australia,Critical
+118,Vendor Name 118,Group 2,Singapore,Low
+119,Vendor Name 119,Type A,Canada,High
+120,Vendor Name 120,Type A,Canada,Low
+121,Vendor Name 121,Type B,Australia,Critical
+122,Vendor Name 122,Group 2,United States,Low
+123,Vendor Name 123,Type B,Canada,Low
+124,Vendor Name 124,Standard,Australia,Low
+125,Vendor Name 125,Type C,India,Critical

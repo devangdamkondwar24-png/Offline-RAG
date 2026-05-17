@@ -1,0 +1,126 @@
+leave_type_id,leave_type,paid_flag,leave_category
+1,Group 1,N,Type B
+2,Group 2,Y,Type A
+3,Type C,N,Group 2
+4,Type C,Y,Type C
+5,Premium,N,Standard
+6,Group 1,Y,Type A
+7,Group 2,Y,Type B
+8,Type C,N,Premium
+9,Type B,Y,Standard
+10,Group 1,Y,Type B
+11,Type A,N,Premium
+12,Standard,N,Group 2
+13,Type C,Y,Group 1
+14,Type B,Y,Type A
+15,Standard,N,Standard
+16,Premium,N,Type C
+17,Standard,N,Group 2
+18,Type B,N,Standard
+19,Premium,N,Type A
+20,Group 1,N,Group 2
+21,Type B,Y,Type C
+22,Type A,N,Type C
+23,Group 1,Y,Group 2
+24,Type C,N,Type B
+25,Group 1,Y,Standard
+26,Type A,Y,Group 2
+27,Type B,Y,Group 1
+28,Premium,Y,Type B
+29,Group 1,N,Group 2
+30,Standard,Y,Type A
+31,Standard,N,Standard
+32,Type B,Y,Standard
+33,Type B,Y,Type C
+34,Type A,Y,Type C
+35,Type A,N,Type A
+36,Type C,N,Type B
+37,Type A,N,Type B
+38,Group 2,Y,Type A
+39,Premium,N,Premium
+40,Group 2,Y,Type A
+41,Group 1,N,Group 2
+42,Type B,Y,Premium
+43,Group 1,Y,Premium
+44,Group 1,N,Type A
+45,Type A,Y,Group 2
+46,Type C,Y,Group 1
+47,Standard,N,Type C
+48,Premium,N,Group 2
+49,Standard,Y,Type A
+50,Standard,Y,Standard
+51,Group 2,Y,Standard
+52,Type C,Y,Type B
+53,Premium,Y,Type B
+54,Standard,Y,Standard
+55,Type B,Y,Premium
+56,Type B,Y,Type B
+57,Type C,N,Type A
+58,Standard,N,Type B
+59,Group 2,Y,Type A
+60,Type A,Y,Type C
+61,Standard,N,Premium
+62,Standard,N,Type B
+63,Standard,Y,Premium
+64,Type B,N,Group 1
+65,Type A,Y,Type C
+66,Type A,Y,Standard
+67,Premium,N,Type A
+68,Type A,Y,Type B
+69,Type A,Y,Group 1
+70,Type A,N,Type B
+71,Standard,Y,Type C
+72,Standard,N,Group 1
+73,Type B,Y,Group 1
+74,Group 1,Y,Group 2
+75,Premium,N,Type C
+76,Type C,N,Group 2
+77,Type B,Y,Type B
+78,Group 1,N,Group 1
+79,Premium,N,Type A
+80,Premium,Y,Premium
+81,Standard,Y,Type A
+82,Type B,Y,Group 2
+83,Group 1,N,Standard
+84,Group 2,Y,Type A
+85,Group 2,Y,Group 2
+86,Type B,Y,Type B
+87,Type A,Y,Type B
+88,Group 2,Y,Type C
+89,Group 2,Y,Type C
+90,Type C,N,Group 2
+91,Type B,Y,Type A
+92,Group 1,N,Premium
+93,Premium,Y,Type B
+94,Premium,Y,Standard
+95,Standard,Y,Group 2
+96,Type B,N,Type A
+97,Group 1,Y,Standard
+98,Premium,N,Group 1
+99,Type B,N,Premium
+100,Type C,Y,Type A
+101,Premium,Y,Premium
+102,Type A,Y,Premium
+103,Premium,Y,Type A
+104,Type C,Y,Premium
+105,Standard,Y,Type A
+106,Standard,Y,Group 1
+107,Premium,Y,Group 1
+108,Premium,N,Type A
+109,Premium,Y,Standard
+110,Type B,N,Type C
+111,Group 1,Y,Premium
+112,Group 2,N,Premium
+113,Type C,N,Type B
+114,Type A,Y,Group 2
+115,Standard,N,Type C
+116,Group 1,Y,Type B
+117,Type B,N,Group 2
+118,Group 2,Y,Type C
+119,Group 1,N,Type A
+120,Group 2,N,Group 1
+121,Type A,Y,Group 2
+122,Type A,Y,Standard
+123,Type C,Y,Group 1
+124,Type C,N,Type A
+125,Type C,N,Group 2

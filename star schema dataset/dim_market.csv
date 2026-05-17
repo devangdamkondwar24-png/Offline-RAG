@@ -1,0 +1,126 @@
+market_id,market_name,market_region,market_maturity
+1,Market Name 1,Americas,Type B
+2,Market Name 2,East,Type A
+3,Market Name 3,North,Group 1
+4,Market Name 4,South,Standard
+5,Market Name 5,West,Type B
+6,Market Name 6,Central,Premium
+7,Market Name 7,West,Group 2
+8,Market Name 8,Central,Type C
+9,Market Name 9,APAC,Type A
+10,Market Name 10,West,Group 2
+11,Market Name 11,Central,Type B
+12,Market Name 12,North,Type C
+13,Market Name 13,North,Type B
+14,Market Name 14,East,Premium
+15,Market Name 15,EMEIA,Type B
+16,Market Name 16,APAC,Standard
+17,Market Name 17,Americas,Standard
+18,Market Name 18,EMEIA,Group 1
+19,Market Name 19,Americas,Group 2
+20,Market Name 20,East,Group 1
+21,Market Name 21,APAC,Group 2
+22,Market Name 22,Central,Premium
+23,Market Name 23,West,Type A
+24,Market Name 24,South,Type A
+25,Market Name 25,North,Group 2
+26,Market Name 26,North,Premium
+27,Market Name 27,North,Type C
+28,Market Name 28,North,Type C
+29,Market Name 29,APAC,Group 1
+30,Market Name 30,East,Type A
+31,Market Name 31,North,Type C
+32,Market Name 32,West,Standard
+33,Market Name 33,West,Group 1
+34,Market Name 34,EMEIA,Type A
+35,Market Name 35,Central,Group 1
+36,Market Name 36,North,Type C
+37,Market Name 37,North,Type A
+38,Market Name 38,Central,Type B
+39,Market Name 39,Central,Group 1
+40,Market Name 40,West,Type A
+41,Market Name 41,North,Group 1
+42,Market Name 42,East,Type A
+43,Market Name 43,South,Type A
+44,Market Name 44,West,Group 1
+45,Market Name 45,Central,Type C
+46,Market Name 46,North,Standard
+47,Market Name 47,APAC,Type A
+48,Market Name 48,East,Type B
+49,Market Name 49,South,Group 1
+50,Market Name 50,Americas,Type A
+51,Market Name 51,North,Group 1
+52,Market Name 52,Americas,Premium
+53,Market Name 53,APAC,Group 1
+54,Market Name 54,East,Type A
+55,Market Name 55,North,Standard
+56,Market Name 56,South,Premium
+57,Market Name 57,Central,Standard
+58,Market Name 58,Central,Standard
+59,Market Name 59,APAC,Type B
+60,Market Name 60,Central,Type A
+61,Market Name 61,Central,Premium
+62,Market Name 62,West,Type B
+63,Market Name 63,APAC,Premium
+64,Market Name 64,North,Standard
+65,Market Name 65,North,Premium
+66,Market Name 66,Americas,Group 2
+67,Market Name 67,APAC,Premium
+68,Market Name 68,West,Standard
+69,Market Name 69,North,Type C
+70,Market Name 70,EMEIA,Type A
+71,Market Name 71,EMEIA,Group 1
+72,Market Name 72,APAC,Group 2
+73,Market Name 73,East,Type C
+74,Market Name 74,EMEIA,Standard
+75,Market Name 75,East,Type C
+76,Market Name 76,EMEIA,Group 1
+77,Market Name 77,East,Group 2
+78,Market Name 78,Americas,Type C
+79,Market Name 79,APAC,Type C
+80,Market Name 80,Central,Type B
+81,Market Name 81,APAC,Standard
+82,Market Name 82,Americas,Type C
+83,Market Name 83,Americas,Type A
+84,Market Name 84,Central,Type B
+85,Market Name 85,EMEIA,Type C
+86,Market Name 86,APAC,Group 1
+87,Market Name 87,East,Type A
+88,Market Name 88,EMEIA,Group 2
+89,Market Name 89,East,Group 2
+90,Market Name 90,EMEIA,Group 2
+91,Market Name 91,East,Premium
+92,Market Name 92,East,Premium
+93,Market Name 93,West,Premium
+94,Market Name 94,Americas,Type A
+95,Market Name 95,Americas,Type A
+96,Market Name 96,North,Group 2
+97,Market Name 97,South,Group 2
+98,Market Name 98,North,Type C
+99,Market Name 99,East,Standard
+100,Market Name 100,West,Standard
+101,Market Name 101,EMEIA,Group 1
+102,Market Name 102,South,Type C
+103,Market Name 103,EMEIA,Group 2
+104,Market Name 104,Americas,Group 2
+105,Market Name 105,Americas,Type B
+106,Market Name 106,EMEIA,Standard
+107,Market Name 107,Americas,Standard
+108,Market Name 108,South,Type B
+109,Market Name 109,APAC,Type B
+110,Market Name 110,West,Standard
+111,Market Name 111,North,Premium
+112,Market Name 112,South,Group 1
+113,Market Name 113,East,Type A
+114,Market Name 114,Central,Type B
+115,Market Name 115,Americas,Type C
+116,Market Name 116,West,Group 2
+117,Market Name 117,South,Premium
+118,Market Name 118,West,Type A
+119,Market Name 119,North,Type A
+120,Market Name 120,Central,Type A
+121,Market Name 121,West,Type B
+122,Market Name 122,South,Type A
+123,Market Name 123,Central,Group 1
+124,Market Name 124,South,Group 1
+125,Market Name 125,EMEIA,Standard

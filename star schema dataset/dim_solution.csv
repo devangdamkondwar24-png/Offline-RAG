@@ -1,0 +1,126 @@
+solution_id,solution_name,solution_area,solution_type
+1,Solution Name 1,Premium,Premium
+2,Solution Name 2,Type A,Type A
+3,Solution Name 3,Premium,Type A
+4,Solution Name 4,Type C,Type A
+5,Solution Name 5,Group 2,Group 2
+6,Solution Name 6,Type C,Type B
+7,Solution Name 7,Premium,Type A
+8,Solution Name 8,Standard,Standard
+9,Solution Name 9,Group 1,Type B
+10,Solution Name 10,Type A,Standard
+11,Solution Name 11,Group 2,Type A
+12,Solution Name 12,Type A,Type A
+13,Solution Name 13,Type C,Group 2
+14,Solution Name 14,Standard,Type C
+15,Solution Name 15,Type C,Group 1
+16,Solution Name 16,Type B,Type B
+17,Solution Name 17,Type B,Group 2
+18,Solution Name 18,Group 2,Group 2
+19,Solution Name 19,Premium,Type C
+20,Solution Name 20,Group 2,Type C
+21,Solution Name 21,Premium,Type B
+22,Solution Name 22,Type B,Type A
+23,Solution Name 23,Group 2,Group 2
+24,Solution Name 24,Type C,Premium
+25,Solution Name 25,Type B,Type B
+26,Solution Name 26,Premium,Premium
+27,Solution Name 27,Group 1,Type B
+28,Solution Name 28,Group 2,Group 2
+29,Solution Name 29,Type A,Type B
+30,Solution Name 30,Type A,Group 2
+31,Solution Name 31,Standard,Group 2
+32,Solution Name 32,Type C,Premium
+33,Solution Name 33,Group 1,Type A
+34,Solution Name 34,Type A,Type B
+35,Solution Name 35,Premium,Group 1
+36,Solution Name 36,Type B,Type B
+37,Solution Name 37,Group 1,Group 2
+38,Solution Name 38,Type B,Type B
+39,Solution Name 39,Type B,Type C
+40,Solution Name 40,Type A,Type A
+41,Solution Name 41,Type B,Standard
+42,Solution Name 42,Type C,Group 1
+43,Solution Name 43,Group 2,Premium
+44,Solution Name 44,Group 2,Premium
+45,Solution Name 45,Group 1,Group 1
+46,Solution Name 46,Type B,Type B
+47,Solution Name 47,Type A,Premium
+48,Solution Name 48,Type A,Group 1
+49,Solution Name 49,Standard,Group 1
+50,Solution Name 50,Group 1,Type B
+51,Solution Name 51,Standard,Group 1
+52,Solution Name 52,Premium,Group 2
+53,Solution Name 53,Premium,Group 1
+54,Solution Name 54,Type A,Group 2
+55,Solution Name 55,Premium,Type C
+56,Solution Name 56,Type B,Standard
+57,Solution Name 57,Group 1,Group 1
+58,Solution Name 58,Premium,Group 2
+59,Solution Name 59,Type C,Type C
+60,Solution Name 60,Type A,Group 1
+61,Solution Name 61,Group 2,Group 2
+62,Solution Name 62,Group 1,Premium
+63,Solution Name 63,Group 1,Group 2
+64,Solution Name 64,Type B,Type C
+65,Solution Name 65,Type B,Standard
+66,Solution Name 66,Type A,Group 2
+67,Solution Name 67,Premium,Standard
+68,Solution Name 68,Standard,Group 1
+69,Solution Name 69,Type B,Premium
+70,Solution Name 70,Group 1,Type B
+71,Solution Name 71,Type B,Type C
+72,Solution Name 72,Type C,Group 1
+73,Solution Name 73,Type C,Type B
+74,Solution Name 74,Standard,Type C
+75,Solution Name 75,Type B,Group 1
+76,Solution Name 76,Group 2,Group 1
+77,Solution Name 77,Type A,Standard
+78,Solution Name 78,Group 2,Type B
+79,Solution Name 79,Standard,Standard
+80,Solution Name 80,Type A,Group 1
+81,Solution Name 81,Standard,Premium
+82,Solution Name 82,Type A,Group 1
+83,Solution Name 83,Group 2,Type C
+84,Solution Name 84,Type C,Group 1
+85,Solution Name 85,Type A,Group 1
+86,Solution Name 86,Group 1,Standard
+87,Solution Name 87,Group 1,Group 1
+88,Solution Name 88,Type A,Group 1
+89,Solution Name 89,Type C,Type C
+90,Solution Name 90,Type B,Type C
+91,Solution Name 91,Type C,Type C
+92,Solution Name 92,Group 1,Type B
+93,Solution Name 93,Type B,Type B
+94,Solution Name 94,Premium,Group 2
+95,Solution Name 95,Standard,Group 2
+96,Solution Name 96,Group 2,Group 2
+97,Solution Name 97,Premium,Type B
+98,Solution Name 98,Premium,Type A
+99,Solution Name 99,Group 1,Type C
+100,Solution Name 100,Type A,Premium
+101,Solution Name 101,Type B,Type A
+102,Solution Name 102,Standard,Type B
+103,Solution Name 103,Type A,Group 2
+104,Solution Name 104,Standard,Group 2
+105,Solution Name 105,Type A,Type C
+106,Solution Name 106,Type A,Group 2
+107,Solution Name 107,Type C,Group 1
+108,Solution Name 108,Type B,Type C
+109,Solution Name 109,Type B,Premium
+110,Solution Name 110,Group 1,Type C
+111,Solution Name 111,Premium,Type B
+112,Solution Name 112,Type B,Group 1
+113,Solution Name 113,Type C,Type B
+114,Solution Name 114,Group 2,Type A
+115,Solution Name 115,Type B,Premium
+116,Solution Name 116,Type A,Group 2
+117,Solution Name 117,Type A,Group 2
+118,Solution Name 118,Standard,Premium
+119,Solution Name 119,Premium,Premium
+120,Solution Name 120,Premium,Standard
+121,Solution Name 121,Type B,Type C
+122,Solution Name 122,Group 2,Group 1
+123,Solution Name 123,Group 1,Type B
+124,Solution Name 124,Type B,Type A
+125,Solution Name 125,Premium,Type B

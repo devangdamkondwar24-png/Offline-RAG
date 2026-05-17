@@ -1,0 +1,126 @@
+customer_segment_id,segment_name,segment_type,segment_value
+1,Segment Name 1,Group 1,Type A
+2,Segment Name 2,Standard,Group 2
+3,Segment Name 3,Type C,Type C
+4,Segment Name 4,Group 1,Type C
+5,Segment Name 5,Type B,Type C
+6,Segment Name 6,Group 1,Group 2
+7,Segment Name 7,Group 2,Group 1
+8,Segment Name 8,Standard,Group 2
+9,Segment Name 9,Group 2,Type A
+10,Segment Name 10,Standard,Group 1
+11,Segment Name 11,Type A,Group 1
+12,Segment Name 12,Type C,Type C
+13,Segment Name 13,Type A,Type C
+14,Segment Name 14,Standard,Group 1
+15,Segment Name 15,Premium,Premium
+16,Segment Name 16,Group 1,Premium
+17,Segment Name 17,Group 2,Premium
+18,Segment Name 18,Type A,Group 1
+19,Segment Name 19,Standard,Group 2
+20,Segment Name 20,Group 2,Type C
+21,Segment Name 21,Standard,Group 1
+22,Segment Name 22,Type A,Group 1
+23,Segment Name 23,Type A,Group 1
+24,Segment Name 24,Premium,Type A
+25,Segment Name 25,Group 1,Type C
+26,Segment Name 26,Group 2,Type A
+27,Segment Name 27,Type A,Type B
+28,Segment Name 28,Standard,Premium
+29,Segment Name 29,Standard,Standard
+30,Segment Name 30,Type A,Group 1
+31,Segment Name 31,Group 1,Standard
+32,Segment Name 32,Type C,Type B
+33,Segment Name 33,Group 2,Group 1
+34,Segment Name 34,Type A,Type C
+35,Segment Name 35,Type C,Group 2
+36,Segment Name 36,Premium,Standard
+37,Segment Name 37,Premium,Group 1
+38,Segment Name 38,Type B,Group 2
+39,Segment Name 39,Group 1,Type A
+40,Segment Name 40,Type A,Standard
+41,Segment Name 41,Type B,Group 2
+42,Segment Name 42,Premium,Standard
+43,Segment Name 43,Premium,Type A
+44,Segment Name 44,Group 2,Group 1
+45,Segment Name 45,Type A,Group 2
+46,Segment Name 46,Type B,Group 1
+47,Segment Name 47,Type C,Standard
+48,Segment Name 48,Group 2,Group 1
+49,Segment Name 49,Premium,Group 2
+50,Segment Name 50,Standard,Standard
+51,Segment Name 51,Type A,Type C
+52,Segment Name 52,Group 2,Type A
+53,Segment Name 53,Standard,Group 2
+54,Segment Name 54,Group 1,Type B
+55,Segment Name 55,Group 1,Type C
+56,Segment Name 56,Premium,Type B
+57,Segment Name 57,Type A,Type C
+58,Segment Name 58,Group 2,Type C
+59,Segment Name 59,Group 1,Type A
+60,Segment Name 60,Standard,Type B
+61,Segment Name 61,Premium,Type A
+62,Segment Name 62,Type B,Group 1
+63,Segment Name 63,Group 1,Type B
+64,Segment Name 64,Type A,Group 1
+65,Segment Name 65,Premium,Standard
+66,Segment Name 66,Premium,Standard
+67,Segment Name 67,Type B,Premium
+68,Segment Name 68,Group 1,Type A
+69,Segment Name 69,Type C,Type B
+70,Segment Name 70,Type B,Type C
+71,Segment Name 71,Premium,Standard
+72,Segment Name 72,Group 2,Premium
+73,Segment Name 73,Group 1,Type B
+74,Segment Name 74,Standard,Group 1
+75,Segment Name 75,Premium,Standard
+76,Segment Name 76,Type A,Type A
+77,Segment Name 77,Type B,Type B
+78,Segment Name 78,Type B,Standard
+79,Segment Name 79,Group 2,Group 2
+80,Segment Name 80,Type A,Group 1
+81,Segment Name 81,Group 1,Type C
+82,Segment Name 82,Premium,Standard
+83,Segment Name 83,Group 1,Type A
+84,Segment Name 84,Standard,Group 2
+85,Segment Name 85,Standard,Type C
+86,Segment Name 86,Standard,Group 2
+87,Segment Name 87,Type A,Group 1
+88,Segment Name 88,Group 1,Type A
+89,Segment Name 89,Type C,Group 1
+90,Segment Name 90,Group 2,Standard
+91,Segment Name 91,Group 1,Type A
+92,Segment Name 92,Type A,Type A
+93,Segment Name 93,Type C,Standard
+94,Segment Name 94,Type C,Group 1
+95,Segment Name 95,Group 1,Group 2
+96,Segment Name 96,Type B,Type B
+97,Segment Name 97,Type A,Type A
+98,Segment Name 98,Type B,Type A
+99,Segment Name 99,Group 2,Type B
+100,Segment Name 100,Standard,Type B
+101,Segment Name 101,Group 1,Standard
+102,Segment Name 102,Group 2,Type C
+103,Segment Name 103,Group 2,Type C
+104,Segment Name 104,Group 1,Type A
+105,Segment Name 105,Premium,Standard
+106,Segment Name 106,Type B,Group 2
+107,Segment Name 107,Group 1,Type A
+108,Segment Name 108,Group 2,Type A
+109,Segment Name 109,Type B,Type B
+110,Segment Name 110,Type B,Type C
+111,Segment Name 111,Type B,Standard
+112,Segment Name 112,Standard,Group 1
+113,Segment Name 113,Type A,Type C
+114,Segment Name 114,Type A,Group 2
+115,Segment Name 115,Premium,Type A
+116,Segment Name 116,Type A,Group 2
+117,Segment Name 117,Standard,Type C
+118,Segment Name 118,Group 2,Group 2
+119,Segment Name 119,Type A,Type C
+120,Segment Name 120,Premium,Type B
+121,Segment Name 121,Type C,Type B
+122,Segment Name 122,Premium,Group 1
+123,Segment Name 123,Premium,Type B
+124,Segment Name 124,Type B,Standard
+125,Segment Name 125,Group 1,Group 1

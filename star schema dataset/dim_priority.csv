@@ -1,0 +1,126 @@
+priority_id,priority_name,priority_level,sla_multiplier
+1,Priority Name 1,Medium,Type B
+2,Priority Name 2,Medium,Type B
+3,Priority Name 3,Critical,Group 1
+4,Priority Name 4,High,Premium
+5,Priority Name 5,Medium,Standard
+6,Priority Name 6,Low,Type B
+7,Priority Name 7,High,Standard
+8,Priority Name 8,Medium,Type A
+9,Priority Name 9,Medium,Group 2
+10,Priority Name 10,Low,Group 1
+11,Priority Name 11,High,Type A
+12,Priority Name 12,Critical,Type C
+13,Priority Name 13,Critical,Type B
+14,Priority Name 14,Low,Standard
+15,Priority Name 15,Low,Type C
+16,Priority Name 16,Medium,Premium
+17,Priority Name 17,Critical,Group 1
+18,Priority Name 18,Critical,Type C
+19,Priority Name 19,Critical,Group 2
+20,Priority Name 20,Low,Group 2
+21,Priority Name 21,Medium,Type B
+22,Priority Name 22,Low,Standard
+23,Priority Name 23,Low,Standard
+24,Priority Name 24,Medium,Group 2
+25,Priority Name 25,Low,Group 1
+26,Priority Name 26,Low,Group 1
+27,Priority Name 27,High,Group 1
+28,Priority Name 28,Low,Premium
+29,Priority Name 29,Medium,Group 2
+30,Priority Name 30,Medium,Type A
+31,Priority Name 31,Low,Type C
+32,Priority Name 32,Medium,Premium
+33,Priority Name 33,High,Type A
+34,Priority Name 34,Critical,Group 1
+35,Priority Name 35,Medium,Type B
+36,Priority Name 36,Low,Premium
+37,Priority Name 37,Medium,Type A
+38,Priority Name 38,Critical,Group 1
+39,Priority Name 39,Low,Group 2
+40,Priority Name 40,Low,Type C
+41,Priority Name 41,Critical,Group 2
+42,Priority Name 42,High,Premium
+43,Priority Name 43,Critical,Premium
+44,Priority Name 44,Critical,Group 1
+45,Priority Name 45,Low,Group 1
+46,Priority Name 46,Medium,Standard
+47,Priority Name 47,Critical,Type B
+48,Priority Name 48,Low,Group 2
+49,Priority Name 49,Critical,Type C
+50,Priority Name 50,High,Type A
+51,Priority Name 51,High,Group 2
+52,Priority Name 52,High,Premium
+53,Priority Name 53,High,Type C
+54,Priority Name 54,Low,Group 1
+55,Priority Name 55,Critical,Group 1
+56,Priority Name 56,Medium,Standard
+57,Priority Name 57,High,Group 2
+58,Priority Name 58,Medium,Standard
+59,Priority Name 59,Medium,Group 2
+60,Priority Name 60,Critical,Type C
+61,Priority Name 61,Low,Type C
+62,Priority Name 62,Critical,Type B
+63,Priority Name 63,Critical,Type B
+64,Priority Name 64,Medium,Premium
+65,Priority Name 65,Medium,Group 1
+66,Priority Name 66,Medium,Group 1
+67,Priority Name 67,Low,Type A
+68,Priority Name 68,High,Type B
+69,Priority Name 69,High,Type B
+70,Priority Name 70,Critical,Standard
+71,Priority Name 71,Medium,Premium
+72,Priority Name 72,High,Standard
+73,Priority Name 73,High,Type C
+74,Priority Name 74,Medium,Type A
+75,Priority Name 75,Low,Group 2
+76,Priority Name 76,Critical,Group 2
+77,Priority Name 77,Low,Standard
+78,Priority Name 78,Critical,Type B
+79,Priority Name 79,Medium,Standard
+80,Priority Name 80,High,Premium
+81,Priority Name 81,Low,Standard
+82,Priority Name 82,Critical,Type C
+83,Priority Name 83,Medium,Type B
+84,Priority Name 84,High,Premium
+85,Priority Name 85,Medium,Type B
+86,Priority Name 86,High,Group 1
+87,Priority Name 87,Medium,Type C
+88,Priority Name 88,Low,Type C
+89,Priority Name 89,Medium,Type B
+90,Priority Name 90,Medium,Type C
+91,Priority Name 91,Medium,Premium
+92,Priority Name 92,Low,Premium
+93,Priority Name 93,Medium,Type A
+94,Priority Name 94,Low,Standard
+95,Priority Name 95,High,Premium
+96,Priority Name 96,Critical,Group 1
+97,Priority Name 97,Low,Type C
+98,Priority Name 98,High,Type C
+99,Priority Name 99,Critical,Premium
+100,Priority Name 100,Critical,Standard
+101,Priority Name 101,High,Group 1
+102,Priority Name 102,High,Premium
+103,Priority Name 103,Critical,Group 1
+104,Priority Name 104,High,Standard
+105,Priority Name 105,High,Type B
+106,Priority Name 106,High,Type B
+107,Priority Name 107,Critical,Type C
+108,Priority Name 108,Critical,Premium
+109,Priority Name 109,High,Group 1
+110,Priority Name 110,Critical,Standard
+111,Priority Name 111,Critical,Premium
+112,Priority Name 112,Low,Group 1
+113,Priority Name 113,Medium,Type C
+114,Priority Name 114,Medium,Type A
+115,Priority Name 115,Medium,Type C
+116,Priority Name 116,High,Type C
+117,Priority Name 117,Low,Group 2
+118,Priority Name 118,Low,Group 2
+119,Priority Name 119,High,Premium
+120,Priority Name 120,High,Group 2
+121,Priority Name 121,Low,Premium
+122,Priority Name 122,High,Type B
+123,Priority Name 123,Critical,Group 2
+124,Priority Name 124,Medium,Type C
+125,Priority Name 125,High,Group 2

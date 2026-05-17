@@ -1,0 +1,126 @@
+skill_id,skill_name,skill_category,skill_level
+1,Skill Name 1,Type B,9
+2,Skill Name 2,Type B,8
+3,Skill Name 3,Standard,8
+4,Skill Name 4,Type B,9
+5,Skill Name 5,Premium,9
+6,Skill Name 6,Type A,4
+7,Skill Name 7,Group 1,8
+8,Skill Name 8,Type A,3
+9,Skill Name 9,Group 2,6
+10,Skill Name 10,Type A,10
+11,Skill Name 11,Premium,7
+12,Skill Name 12,Type A,2
+13,Skill Name 13,Type C,10
+14,Skill Name 14,Type C,1
+15,Skill Name 15,Group 2,3
+16,Skill Name 16,Type A,6
+17,Skill Name 17,Type C,6
+18,Skill Name 18,Type C,5
+19,Skill Name 19,Group 1,1
+20,Skill Name 20,Premium,3
+21,Skill Name 21,Type B,10
+22,Skill Name 22,Group 1,1
+23,Skill Name 23,Type C,5
+24,Skill Name 24,Type B,3
+25,Skill Name 25,Premium,8
+26,Skill Name 26,Type A,2
+27,Skill Name 27,Group 2,6
+28,Skill Name 28,Type A,1
+29,Skill Name 29,Group 1,8
+30,Skill Name 30,Group 2,5
+31,Skill Name 31,Group 2,8
+32,Skill Name 32,Type C,7
+33,Skill Name 33,Group 1,10
+34,Skill Name 34,Type B,3
+35,Skill Name 35,Group 2,8
+36,Skill Name 36,Premium,8
+37,Skill Name 37,Standard,8
+38,Skill Name 38,Type B,6
+39,Skill Name 39,Type A,10
+40,Skill Name 40,Standard,10
+41,Skill Name 41,Group 1,7
+42,Skill Name 42,Type B,7
+43,Skill Name 43,Type C,9
+44,Skill Name 44,Type A,8
+45,Skill Name 45,Standard,5
+46,Skill Name 46,Standard,2
+47,Skill Name 47,Premium,3
+48,Skill Name 48,Standard,1
+49,Skill Name 49,Group 2,5
+50,Skill Name 50,Group 2,2
+51,Skill Name 51,Standard,9
+52,Skill Name 52,Type A,4
+53,Skill Name 53,Group 2,9
+54,Skill Name 54,Group 2,1
+55,Skill Name 55,Group 2,9
+56,Skill Name 56,Type B,8
+57,Skill Name 57,Group 2,1
+58,Skill Name 58,Type A,9
+59,Skill Name 59,Type B,1
+60,Skill Name 60,Type C,4
+61,Skill Name 61,Type B,10
+62,Skill Name 62,Group 1,2
+63,Skill Name 63,Premium,9
+64,Skill Name 64,Group 2,6
+65,Skill Name 65,Group 1,10
+66,Skill Name 66,Type A,8
+67,Skill Name 67,Premium,1
+68,Skill Name 68,Type C,7
+69,Skill Name 69,Type B,7
+70,Skill Name 70,Type A,9
+71,Skill Name 71,Type C,7
+72,Skill Name 72,Type C,2
+73,Skill Name 73,Type A,2
+74,Skill Name 74,Group 2,3
+75,Skill Name 75,Type C,3
+76,Skill Name 76,Type B,5
+77,Skill Name 77,Premium,2
+78,Skill Name 78,Type B,5
+79,Skill Name 79,Group 1,3
+80,Skill Name 80,Type A,10
+81,Skill Name 81,Type C,3
+82,Skill Name 82,Type A,1
+83,Skill Name 83,Type C,7
+84,Skill Name 84,Type A,6
+85,Skill Name 85,Type B,7
+86,Skill Name 86,Type C,5
+87,Skill Name 87,Group 1,2
+88,Skill Name 88,Type A,4
+89,Skill Name 89,Type B,10
+90,Skill Name 90,Group 2,4
+91,Skill Name 91,Group 1,9
+92,Skill Name 92,Premium,9
+93,Skill Name 93,Group 1,2
+94,Skill Name 94,Type C,1
+95,Skill Name 95,Type C,8
+96,Skill Name 96,Group 2,7
+97,Skill Name 97,Type A,8
+98,Skill Name 98,Type A,7
+99,Skill Name 99,Standard,4
+100,Skill Name 100,Type A,5
+101,Skill Name 101,Group 2,10
+102,Skill Name 102,Standard,2
+103,Skill Name 103,Type B,9
+104,Skill Name 104,Standard,3
+105,Skill Name 105,Type C,10
+106,Skill Name 106,Group 1,8
+107,Skill Name 107,Type A,9
+108,Skill Name 108,Type B,3
+109,Skill Name 109,Type C,9
+110,Skill Name 110,Type B,4
+111,Skill Name 111,Group 2,7
+112,Skill Name 112,Group 2,8
+113,Skill Name 113,Type A,1
+114,Skill Name 114,Premium,8
+115,Skill Name 115,Premium,10
+116,Skill Name 116,Type C,3
+117,Skill Name 117,Type A,1
+118,Skill Name 118,Group 1,5
+119,Skill Name 119,Group 2,5
+120,Skill Name 120,Premium,7
+121,Skill Name 121,Type C,4
+122,Skill Name 122,Group 2,9
+123,Skill Name 123,Type C,1
+124,Skill Name 124,Type B,9
+125,Skill Name 125,Group 2,2

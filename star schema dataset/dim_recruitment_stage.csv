@@ -1,0 +1,126 @@
+recruitment_stage_id,stage_name,stage_order,stage_category
+1,Stage Name 1,3,Group 1
+2,Stage Name 2,7,Group 2
+3,Stage Name 3,2,Type B
+4,Stage Name 4,7,Type B
+5,Stage Name 5,5,Group 2
+6,Stage Name 6,4,Type C
+7,Stage Name 7,6,Standard
+8,Stage Name 8,1,Type C
+9,Stage Name 9,5,Premium
+10,Stage Name 10,3,Premium
+11,Stage Name 11,10,Group 1
+12,Stage Name 12,1,Group 2
+13,Stage Name 13,1,Standard
+14,Stage Name 14,8,Type A
+15,Stage Name 15,7,Type B
+16,Stage Name 16,4,Group 1
+17,Stage Name 17,10,Premium
+18,Stage Name 18,10,Group 2
+19,Stage Name 19,8,Group 2
+20,Stage Name 20,6,Premium
+21,Stage Name 21,1,Premium
+22,Stage Name 22,10,Premium
+23,Stage Name 23,9,Type B
+24,Stage Name 24,3,Type A
+25,Stage Name 25,1,Type C
+26,Stage Name 26,1,Type A
+27,Stage Name 27,7,Type C
+28,Stage Name 28,9,Type A
+29,Stage Name 29,9,Group 2
+30,Stage Name 30,1,Type C
+31,Stage Name 31,5,Premium
+32,Stage Name 32,3,Group 2
+33,Stage Name 33,8,Group 1
+34,Stage Name 34,4,Group 2
+35,Stage Name 35,4,Group 1
+36,Stage Name 36,4,Group 2
+37,Stage Name 37,2,Group 1
+38,Stage Name 38,5,Type B
+39,Stage Name 39,3,Standard
+40,Stage Name 40,2,Type B
+41,Stage Name 41,7,Group 2
+42,Stage Name 42,5,Standard
+43,Stage Name 43,3,Group 2
+44,Stage Name 44,10,Standard
+45,Stage Name 45,5,Group 1
+46,Stage Name 46,5,Type B
+47,Stage Name 47,1,Type B
+48,Stage Name 48,7,Premium
+49,Stage Name 49,3,Type C
+50,Stage Name 50,9,Group 1
+51,Stage Name 51,4,Type A
+52,Stage Name 52,5,Premium
+53,Stage Name 53,5,Type A
+54,Stage Name 54,8,Premium
+55,Stage Name 55,1,Premium
+56,Stage Name 56,7,Type C
+57,Stage Name 57,7,Type B
+58,Stage Name 58,6,Premium
+59,Stage Name 59,6,Premium
+60,Stage Name 60,5,Premium
+61,Stage Name 61,1,Type B
+62,Stage Name 62,7,Premium
+63,Stage Name 63,4,Standard
+64,Stage Name 64,6,Type C
+65,Stage Name 65,9,Standard
+66,Stage Name 66,3,Type C
+67,Stage Name 67,4,Premium
+68,Stage Name 68,1,Standard
+69,Stage Name 69,2,Group 1
+70,Stage Name 70,7,Type C
+71,Stage Name 71,7,Premium
+72,Stage Name 72,5,Premium
+73,Stage Name 73,5,Group 2
+74,Stage Name 74,10,Premium
+75,Stage Name 75,9,Group 2
+76,Stage Name 76,1,Premium
+77,Stage Name 77,4,Standard
+78,Stage Name 78,2,Type C
+79,Stage Name 79,4,Group 2
+80,Stage Name 80,9,Group 2
+81,Stage Name 81,3,Premium
+82,Stage Name 82,5,Type C
+83,Stage Name 83,3,Group 1
+84,Stage Name 84,10,Premium
+85,Stage Name 85,1,Standard
+86,Stage Name 86,6,Type A
+87,Stage Name 87,5,Standard
+88,Stage Name 88,1,Premium
+89,Stage Name 89,5,Type B
+90,Stage Name 90,4,Type B
+91,Stage Name 91,4,Premium
+92,Stage Name 92,6,Type B
+93,Stage Name 93,9,Type C
+94,Stage Name 94,10,Type C
+95,Stage Name 95,2,Group 1
+96,Stage Name 96,4,Premium
+97,Stage Name 97,3,Premium
+98,Stage Name 98,2,Type A
+99,Stage Name 99,2,Standard
+100,Stage Name 100,10,Group 1
+101,Stage Name 101,9,Group 1
+102,Stage Name 102,2,Group 2
+103,Stage Name 103,1,Group 2
+104,Stage Name 104,4,Type B
+105,Stage Name 105,10,Type A
+106,Stage Name 106,4,Group 1
+107,Stage Name 107,4,Type B
+108,Stage Name 108,7,Standard
+109,Stage Name 109,6,Type B
+110,Stage Name 110,1,Group 1
+111,Stage Name 111,1,Standard
+112,Stage Name 112,2,Type A
+113,Stage Name 113,10,Premium
+114,Stage Name 114,9,Group 1
+115,Stage Name 115,6,Group 1
+116,Stage Name 116,2,Group 1
+117,Stage Name 117,9,Premium
+118,Stage Name 118,7,Premium
+119,Stage Name 119,9,Standard
+120,Stage Name 120,9,Type A
+121,Stage Name 121,1,Type B
+122,Stage Name 122,4,Premium
+123,Stage Name 123,1,Premium
+124,Stage Name 124,1,Group 2
+125,Stage Name 125,2,Type C

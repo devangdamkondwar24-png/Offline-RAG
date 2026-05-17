@@ -1,0 +1,126 @@
+scenario_id,scenario_name,scenario_type,scenario_status
+1,Scenario Name 1,Type C,On Hold
+2,Scenario Name 2,Premium,Cancelled
+3,Scenario Name 3,Group 1,Cancelled
+4,Scenario Name 4,Type B,In Progress
+5,Scenario Name 5,Type C,On Hold
+6,Scenario Name 6,Group 1,On Hold
+7,Scenario Name 7,Group 2,Cancelled
+8,Scenario Name 8,Type B,In Progress
+9,Scenario Name 9,Premium,Completed
+10,Scenario Name 10,Type B,Cancelled
+11,Scenario Name 11,Group 2,Active
+12,Scenario Name 12,Type C,Completed
+13,Scenario Name 13,Type A,Completed
+14,Scenario Name 14,Type B,Cancelled
+15,Scenario Name 15,Premium,Cancelled
+16,Scenario Name 16,Type C,Closed
+17,Scenario Name 17,Premium,Planned
+18,Scenario Name 18,Group 1,Completed
+19,Scenario Name 19,Premium,In Progress
+20,Scenario Name 20,Type A,On Hold
+21,Scenario Name 21,Type C,Closed
+22,Scenario Name 22,Type B,On Hold
+23,Scenario Name 23,Type A,Active
+24,Scenario Name 24,Standard,Completed
+25,Scenario Name 25,Premium,Planned
+26,Scenario Name 26,Type A,On Hold
+27,Scenario Name 27,Group 1,In Progress
+28,Scenario Name 28,Type B,Planned
+29,Scenario Name 29,Standard,Planned
+30,Scenario Name 30,Group 2,Closed
+31,Scenario Name 31,Group 2,Planned
+32,Scenario Name 32,Premium,On Hold
+33,Scenario Name 33,Type A,On Hold
+34,Scenario Name 34,Group 1,On Hold
+35,Scenario Name 35,Type B,Completed
+36,Scenario Name 36,Group 2,Planned
+37,Scenario Name 37,Type C,Closed
+38,Scenario Name 38,Group 2,Closed
+39,Scenario Name 39,Type C,Active
+40,Scenario Name 40,Type A,Active
+41,Scenario Name 41,Premium,On Hold
+42,Scenario Name 42,Group 2,Planned
+43,Scenario Name 43,Type C,Closed
+44,Scenario Name 44,Type C,In Progress
+45,Scenario Name 45,Standard,Planned
+46,Scenario Name 46,Group 2,Active
+47,Scenario Name 47,Standard,Planned
+48,Scenario Name 48,Standard,On Hold
+49,Scenario Name 49,Group 1,Closed
+50,Scenario Name 50,Type C,Cancelled
+51,Scenario Name 51,Premium,In Progress
+52,Scenario Name 52,Type A,Completed
+53,Scenario Name 53,Type C,On Hold
+54,Scenario Name 54,Group 2,In Progress
+55,Scenario Name 55,Group 2,Active
+56,Scenario Name 56,Group 2,Active
+57,Scenario Name 57,Standard,Completed
+58,Scenario Name 58,Standard,Closed
+59,Scenario Name 59,Group 1,Active
+60,Scenario Name 60,Type A,Closed
+61,Scenario Name 61,Type B,Active
+62,Scenario Name 62,Group 2,Closed
+63,Scenario Name 63,Standard,Closed
+64,Scenario Name 64,Type A,In Progress
+65,Scenario Name 65,Type C,On Hold
+66,Scenario Name 66,Type C,Active
+67,Scenario Name 67,Group 1,On Hold
+68,Scenario Name 68,Premium,Active
+69,Scenario Name 69,Group 1,Planned
+70,Scenario Name 70,Group 2,Active
+71,Scenario Name 71,Group 2,Planned
+72,Scenario Name 72,Standard,In Progress
+73,Scenario Name 73,Group 1,Completed
+74,Scenario Name 74,Type B,Cancelled
+75,Scenario Name 75,Premium,Active
+76,Scenario Name 76,Premium,Closed
+77,Scenario Name 77,Group 1,Closed
+78,Scenario Name 78,Type A,In Progress
+79,Scenario Name 79,Premium,On Hold
+80,Scenario Name 80,Type B,Closed
+81,Scenario Name 81,Type A,Completed
+82,Scenario Name 82,Standard,Cancelled
+83,Scenario Name 83,Type A,Active
+84,Scenario Name 84,Standard,In Progress
+85,Scenario Name 85,Standard,Closed
+86,Scenario Name 86,Group 1,Active
+87,Scenario Name 87,Type A,Closed
+88,Scenario Name 88,Premium,Closed
+89,Scenario Name 89,Type B,In Progress
+90,Scenario Name 90,Type B,Cancelled
+91,Scenario Name 91,Type C,On Hold
+92,Scenario Name 92,Group 1,In Progress
+93,Scenario Name 93,Standard,Completed
+94,Scenario Name 94,Group 1,Active
+95,Scenario Name 95,Group 2,In Progress
+96,Scenario Name 96,Type C,Planned
+97,Scenario Name 97,Type A,Completed
+98,Scenario Name 98,Standard,Completed
+99,Scenario Name 99,Group 1,Cancelled
+100,Scenario Name 100,Type A,Active
+101,Scenario Name 101,Type B,Cancelled
+102,Scenario Name 102,Type A,Closed
+103,Scenario Name 103,Type B,Cancelled
+104,Scenario Name 104,Group 1,Active
+105,Scenario Name 105,Type C,Completed
+106,Scenario Name 106,Type A,Cancelled
+107,Scenario Name 107,Type C,Cancelled
+108,Scenario Name 108,Premium,Closed
+109,Scenario Name 109,Group 1,Closed
+110,Scenario Name 110,Type B,Cancelled
+111,Scenario Name 111,Type A,Completed
+112,Scenario Name 112,Standard,Cancelled
+113,Scenario Name 113,Type C,On Hold
+114,Scenario Name 114,Group 2,On Hold
+115,Scenario Name 115,Group 2,Planned
+116,Scenario Name 116,Type B,In Progress
+117,Scenario Name 117,Type B,In Progress
+118,Scenario Name 118,Group 2,On Hold
+119,Scenario Name 119,Type C,Closed
+120,Scenario Name 120,Type C,On Hold
+121,Scenario Name 121,Group 1,Active
+122,Scenario Name 122,Standard,On Hold
+123,Scenario Name 123,Group 1,Active
+124,Scenario Name 124,Group 1,Cancelled
+125,Scenario Name 125,Standard,Completed

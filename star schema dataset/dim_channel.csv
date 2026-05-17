@@ -1,0 +1,126 @@
+channel_id,channel_name,channel_type,channel_owner
+1,Channel Name 1,Type B,Type A
+2,Channel Name 2,Premium,Premium
+3,Channel Name 3,Group 2,Type B
+4,Channel Name 4,Standard,Premium
+5,Channel Name 5,Type C,Type C
+6,Channel Name 6,Standard,Group 1
+7,Channel Name 7,Premium,Premium
+8,Channel Name 8,Type A,Premium
+9,Channel Name 9,Standard,Standard
+10,Channel Name 10,Standard,Type A
+11,Channel Name 11,Premium,Type B
+12,Channel Name 12,Standard,Standard
+13,Channel Name 13,Group 2,Group 2
+14,Channel Name 14,Type C,Type B
+15,Channel Name 15,Premium,Standard
+16,Channel Name 16,Group 2,Group 1
+17,Channel Name 17,Premium,Type A
+18,Channel Name 18,Premium,Type A
+19,Channel Name 19,Type B,Group 1
+20,Channel Name 20,Type A,Type B
+21,Channel Name 21,Type C,Type B
+22,Channel Name 22,Group 1,Type C
+23,Channel Name 23,Group 2,Type C
+24,Channel Name 24,Group 2,Type C
+25,Channel Name 25,Group 1,Type C
+26,Channel Name 26,Premium,Type B
+27,Channel Name 27,Type B,Premium
+28,Channel Name 28,Type A,Type C
+29,Channel Name 29,Type A,Standard
+30,Channel Name 30,Premium,Type B
+31,Channel Name 31,Type A,Type B
+32,Channel Name 32,Group 1,Type A
+33,Channel Name 33,Group 1,Type A
+34,Channel Name 34,Type C,Group 2
+35,Channel Name 35,Type B,Group 1
+36,Channel Name 36,Type B,Group 2
+37,Channel Name 37,Group 1,Type C
+38,Channel Name 38,Type A,Type B
+39,Channel Name 39,Group 2,Group 2
+40,Channel Name 40,Type A,Group 1
+41,Channel Name 41,Standard,Standard
+42,Channel Name 42,Type A,Group 1
+43,Channel Name 43,Group 1,Premium
+44,Channel Name 44,Group 2,Type A
+45,Channel Name 45,Group 1,Type B
+46,Channel Name 46,Type B,Type B
+47,Channel Name 47,Premium,Type C
+48,Channel Name 48,Group 2,Standard
+49,Channel Name 49,Type A,Type C
+50,Channel Name 50,Type C,Type C
+51,Channel Name 51,Premium,Type B
+52,Channel Name 52,Premium,Standard
+53,Channel Name 53,Standard,Standard
+54,Channel Name 54,Type A,Type B
+55,Channel Name 55,Standard,Standard
+56,Channel Name 56,Premium,Type C
+57,Channel Name 57,Type A,Type B
+58,Channel Name 58,Type A,Type A
+59,Channel Name 59,Type A,Group 2
+60,Channel Name 60,Type C,Group 1
+61,Channel Name 61,Group 1,Group 2
+62,Channel Name 62,Premium,Standard
+63,Channel Name 63,Group 1,Type C
+64,Channel Name 64,Group 1,Premium
+65,Channel Name 65,Type C,Group 2
+66,Channel Name 66,Type A,Type C
+67,Channel Name 67,Group 1,Group 2
+68,Channel Name 68,Standard,Premium
+69,Channel Name 69,Type C,Type C
+70,Channel Name 70,Type C,Group 1
+71,Channel Name 71,Premium,Type B
+72,Channel Name 72,Type B,Type C
+73,Channel Name 73,Group 1,Premium
+74,Channel Name 74,Type A,Type B
+75,Channel Name 75,Premium,Premium
+76,Channel Name 76,Type C,Group 1
+77,Channel Name 77,Group 1,Type A
+78,Channel Name 78,Type A,Type A
+79,Channel Name 79,Group 2,Type A
+80,Channel Name 80,Premium,Type A
+81,Channel Name 81,Premium,Premium
+82,Channel Name 82,Group 2,Type A
+83,Channel Name 83,Type A,Type B
+84,Channel Name 84,Type A,Premium
+85,Channel Name 85,Standard,Premium
+86,Channel Name 86,Group 1,Group 2
+87,Channel Name 87,Type B,Type A
+88,Channel Name 88,Group 1,Group 1
+89,Channel Name 89,Type C,Premium
+90,Channel Name 90,Type A,Group 1
+91,Channel Name 91,Type B,Group 1
+92,Channel Name 92,Group 2,Type A
+93,Channel Name 93,Group 2,Type A
+94,Channel Name 94,Group 2,Type A
+95,Channel Name 95,Premium,Standard
+96,Channel Name 96,Standard,Type C
+97,Channel Name 97,Group 1,Type A
+98,Channel Name 98,Type B,Group 2
+99,Channel Name 99,Type A,Premium
+100,Channel Name 100,Standard,Type A
+101,Channel Name 101,Type C,Standard
+102,Channel Name 102,Type A,Group 1
+103,Channel Name 103,Type A,Type B
+104,Channel Name 104,Group 2,Type A
+105,Channel Name 105,Group 1,Group 1
+106,Channel Name 106,Type A,Type B
+107,Channel Name 107,Type A,Group 1
+108,Channel Name 108,Standard,Type B
+109,Channel Name 109,Type C,Type A
+110,Channel Name 110,Type A,Premium
+111,Channel Name 111,Premium,Type C
+112,Channel Name 112,Type C,Group 2
+113,Channel Name 113,Type C,Group 1
+114,Channel Name 114,Type C,Type B
+115,Channel Name 115,Premium,Group 1
+116,Channel Name 116,Type B,Type A
+117,Channel Name 117,Standard,Type B
+118,Channel Name 118,Type A,Type A
+119,Channel Name 119,Group 2,Group 1
+120,Channel Name 120,Type B,Type C
+121,Channel Name 121,Group 2,Premium
+122,Channel Name 122,Group 2,Standard
+123,Channel Name 123,Type C,Group 1
+124,Channel Name 124,Group 1,Standard
+125,Channel Name 125,Group 1,Group 2

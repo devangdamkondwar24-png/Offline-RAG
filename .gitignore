@@ -1,0 +1,23 @@
+# Virtual Environment
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Large generated databases
+*.duckdb
+*.db
+consulting_milvus.db/
+ecomm_milvus_dwh.db/
+local_milvus.db/
+local_milvus_massive.db/
+
+# Scratch files
+scratch/
+
+# IDE/OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

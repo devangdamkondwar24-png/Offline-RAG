@@ -1,0 +1,126 @@
+country_id,country_name,continent,currency,tax_region
+1,Australia,Type A,EUR,South
+2,United States,Premium,USD,South
+3,United States,Type A,INR,West
+4,India,Type B,USD,Americas
+5,Australia,Type C,SGD,South
+6,Australia,Group 2,AUD,Central
+7,United States,Premium,INR,North
+8,Singapore,Type A,USD,APAC
+9,United States,Premium,USD,South
+10,Singapore,Premium,GBP,South
+11,Germany,Type A,EUR,North
+12,United States,Type B,AUD,Americas
+13,Singapore,Premium,SGD,Americas
+14,Australia,Group 1,INR,Americas
+15,Germany,Standard,EUR,East
+16,Germany,Type C,USD,East
+17,India,Type C,GBP,APAC
+18,Germany,Type B,INR,West
+19,Canada,Standard,GBP,APAC
+20,Australia,Group 1,AUD,APAC
+21,United Kingdom,Type A,INR,Central
+22,United States,Group 1,USD,Americas
+23,United States,Type B,SGD,West
+24,Australia,Standard,AUD,North
+25,Australia,Group 1,SGD,EMEIA
+26,United Kingdom,Group 1,AUD,APAC
+27,United Kingdom,Type C,AUD,EMEIA
+28,Germany,Group 1,GBP,East
+29,India,Type A,GBP,West
+30,Singapore,Type A,GBP,North
+31,United States,Premium,EUR,EMEIA
+32,United Kingdom,Premium,AUD,West
+33,Australia,Type B,INR,West
+34,Germany,Standard,USD,Central
+35,Canada,Group 2,SGD,North
+36,Singapore,Premium,USD,Americas
+37,India,Type C,USD,East
+38,India,Type B,AUD,EMEIA
+39,Australia,Premium,SGD,EMEIA
+40,Canada,Group 2,INR,EMEIA
+41,United States,Group 2,AUD,East
+42,UAE,Group 2,USD,APAC
+43,UAE,Group 2,GBP,East
+44,Germany,Group 1,INR,South
+45,Australia,Type A,USD,West
+46,United States,Type A,AUD,APAC
+47,Germany,Type A,GBP,West
+48,Germany,Premium,USD,EMEIA
+49,India,Standard,USD,EMEIA
+50,UAE,Type A,INR,East
+51,Germany,Group 2,SGD,East
+52,India,Premium,INR,EMEIA
+53,United States,Type A,GBP,Americas
+54,Germany,Group 2,INR,EMEIA
+55,India,Type C,GBP,East
+56,Singapore,Type B,SGD,Americas
+57,Australia,Premium,SGD,APAC
+58,Singapore,Standard,GBP,East
+59,United States,Standard,AUD,EMEIA
+60,United Kingdom,Type B,SGD,East
+61,Australia,Group 1,GBP,Central
+62,Australia,Type B,USD,North
+63,Australia,Standard,AUD,Americas
+64,Australia,Premium,AUD,North
+65,Australia,Type B,AUD,EMEIA
+66,UAE,Premium,AUD,West
+67,United Kingdom,Standard,AUD,South
+68,UAE,Group 1,USD,EMEIA
+69,United Kingdom,Standard,INR,West
+70,United Kingdom,Type C,GBP,East
+71,Singapore,Standard,INR,EMEIA
+72,Germany,Group 1,INR,Central
+73,UAE,Type B,USD,South
+74,United Kingdom,Type C,GBP,South
+75,Singapore,Standard,INR,North
+76,United States,Group 1,EUR,Americas
+77,Germany,Type B,EUR,APAC
+78,Germany,Group 1,GBP,Americas
+79,Singapore,Type A,EUR,West
+80,UAE,Type B,EUR,South
+81,United Kingdom,Premium,INR,Central
+82,UAE,Type A,GBP,Central
+83,United States,Type A,INR,EMEIA
+84,UAE,Type B,EUR,East
+85,United States,Standard,INR,South
+86,Australia,Type C,AUD,APAC
+87,Australia,Standard,INR,Americas
+88,UAE,Standard,USD,Americas
+89,India,Type B,INR,South
+90,Singapore,Type C,USD,West
+91,Germany,Group 1,SGD,Central
+92,Singapore,Standard,GBP,Central
+93,Germany,Type B,INR,North
+94,Canada,Group 1,AUD,APAC
+95,Germany,Type B,INR,EMEIA
+96,United Kingdom,Type A,EUR,South
+97,United Kingdom,Type C,SGD,APAC
+98,United States,Type B,INR,North
+99,Singapore,Type B,USD,Central
+100,United Kingdom,Type A,EUR,South
+101,Germany,Type C,EUR,APAC
+102,Canada,Group 1,SGD,Central
+103,Singapore,Type A,SGD,Americas
+104,Germany,Type B,GBP,Americas
+105,UAE,Type C,USD,APAC
+106,UAE,Type A,GBP,APAC
+107,India,Group 1,GBP,West
+108,Australia,Premium,GBP,North
+109,Germany,Type B,SGD,South
+110,Canada,Type A,SGD,EMEIA
+111,UAE,Premium,AUD,Americas
+112,India,Premium,AUD,West
+113,UAE,Group 2,INR,Americas
+114,Australia,Premium,AUD,Americas
+115,Singapore,Group 2,SGD,APAC
+116,UAE,Group 2,USD,APAC
+117,India,Type C,INR,Americas
+118,India,Premium,SGD,North
+119,India,Group 2,AUD,East
+120,United States,Type A,EUR,East
+121,Singapore,Type B,USD,West
+122,United States,Type B,INR,Americas
+123,UAE,Type A,SGD,Americas
+124,Germany,Type B,SGD,East
+125,United States,Premium,AUD,Central

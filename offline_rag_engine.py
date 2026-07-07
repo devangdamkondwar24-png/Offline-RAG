@@ -357,7 +357,8 @@ class StarSchemaRAGEngine:
             "2. If the user asks for \"min revenue\", \"minimum revenue\", \"lowest revenue\", or \"least revenue\" "
             "by a dimension (such as country, client, industry, service line, etc.), calculate the total revenue using "
             "SUM(net_revenue), group by that dimension, sort ascending (ORDER BY ... ASC), and return exactly one row (LIMIT 1). "
-            "Do NOT use MIN(revenue) unless the user explicitly asks for the smallest individual transaction/record.\n\n"
+            "Do NOT use MIN(revenue) unless the user explicitly asks for the smallest individual transaction/record.\n"
+            "3. **Avoid Duplicate Listing:** When a query requests only dimension names/attributes (e.g. client names, country names, etc.) without performing any numerical aggregation (like SUM, COUNT, AVG, MIN, MAX), ALWAYS use `SELECT DISTINCT` instead of `SELECT` to eliminate duplicate rows caused by many-to-one join paths with fact tables.\n\n"
         )
         
         schema_context = "### DDL SCHEMA DEFINITIONS:\n"
